@@ -196,7 +196,7 @@
       <ul class="list">
         <li><a href="https://github.com/saswattulo" target="_blank" rel="noopener">saswattulo</a> on GitHub</li>
         <li><a href="https://twitter.com/TuloSaswat" target="_blank" rel="noopener">TuloSaswat</a> on Twitter / X</li>
-        <li><a href="mailto:tulosaswat@gmail.com">tulosaswat@gmail.com</a></li>
+        <li><a href="mailto:saswattulo@gmail.com">saswattulo@gmail.com</a></li>
       </ul>
     </section>
 
@@ -205,6 +205,31 @@
       <h2>projects:</h2>
       <p>Things I've built, roughly newest first. Everything is on <a href="https://github.com/saswattulo" target="_blank" rel="noopener">GitHub</a>.</p>
       <div class="projects">
+        <div class="project">
+          <h3><a href="https://learning-graph-saswat.vercel.app/" target="_blank" rel="noopener">Learning Graph</a> <span class="muted">(live)</span></h3>
+          <p>A custom MCP server that plugs into Claude. Say "log this" at the end of a chat and it extracts the concepts, writes a proper blog post, and links each idea into a knowledge graph. New concepts are deduplicated against old ones with embeddings in Qdrant, so relearning something merges instead of duplicating. "Ask my brain" is RAG over my own notes: answers are grounded only in what I've logged, cite the concepts they use, and say so when my notes don't cover the question.</p>
+          <span class="tag">MCP</span><span class="tag">RAG</span><span class="tag">Qdrant</span><span class="tag">Postgres</span><span class="tag">LLM</span>
+        </div>
+        <div class="project">
+          <h3><a href="https://github.com/saswattulo/state-search-model" target="_blank" rel="noopener">Signed-decay SSMs</a> <span class="muted">(research)</span></h3>
+          <p>Standard Mamba keeps every state decay in (0, 1), so it provably can't learn parity. I let decays go negative and wrote a gauge transform that runs them through Mamba-2's chunked SSD kernel unchanged (the stock kernel works in log-space and NaNs on negatives). Matches the sequential scan to 5e-16 and trains up to 57× faster at L=2048. Signed and split variants learn parity where positive decays never do, and the best configs extrapolate to 13–16× the training length. I also report the hypotheses that failed.</p>
+          <span class="tag">PyTorch</span><span class="tag">SSM / Mamba</span><span class="tag">Kernels</span><span class="tag">Research</span>
+        </div>
+        <div class="project">
+          <h3><a href="https://silicon-bricks-assignment-app.vercel.app/" target="_blank" rel="noopener">Plot Envelope · Bangkok</a> <span class="muted">(live)</span></h3>
+          <p>Draw a plot anywhere in Bangkok and see what zoning and building rules allow, as a 3D massing envelope, with concept designs and a pass/fail compliance checklist. Built under a 48-hour deadline: messy regulations turned into a deterministic rules engine, so every number on screen can be traced back to the rule that produced it.</p>
+          <span class="tag">Geospatial</span><span class="tag">3D</span><span class="tag">Rules engine</span><span class="tag">48h build</span>
+        </div>
+        <div class="project">
+          <h3><a href="https://gratipad.com" target="_blank" rel="noopener">GratiPad</a> <span class="muted">(live SaaS · web + Android)</span></h3>
+          <p>A gratitude journal I built and run end to end under BitBlox, on the web and as an Android app, with real users and paid plans. Includes a Gratitude Coach built on Lamatic.ai's GenOps platform that reflects on your entries. Behind it: one FastAPI backend serving both clients, encrypted entries, offline sync, payments, and the unglamorous production work of domains, SEO, and keeping it up.</p>
+          <span class="tag">LLM</span><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">Flutter</span><span class="tag">Production</span>
+        </div>
+        <div class="project">
+          <h3><a href="https://github.com/saswattulo/bookworm" target="_blank" rel="noopener">bookworm</a></h3>
+          <p>Natural-language search over your browser bookmarks. Syncs bookmarks from Chrome, Firefox, and Brave, embeds them into a local DuckDB vector store, and answers questions with retrieval plus an LLM. Search "Japan" and it finds your Osaka bookmark. My fork of kiran94/bookworm, shipped on PyPI as <code>bookworm_genai</code>.</p>
+          <span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Embeddings</span><span class="tag">DuckDB</span><span class="tag">LangChain</span>
+        </div>
         <div class="project">
           <h3><a href="https://github.com/saswattulo/NoMem" target="_blank" rel="noopener">NoMem</a></h3>
           <p>Not Only Memory: a transparent, token-budgeted memory layer for agentic and RAG apps. Framework-neutral, local-first (SQLite), and no LLM or API key required.</p>
@@ -226,11 +251,6 @@
           <span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">MongoDB</span><span class="tag">RL</span>
         </div>
         <div class="project">
-          <h3>Gratify <span class="muted">(private)</span></h3>
-          <p>An app across Flutter mobile, a TypeScript web client, and a Python backend.</p>
-          <span class="tag">Dart</span><span class="tag">TypeScript</span><span class="tag">Python</span>
-        </div>
-        <div class="project">
           <h3><a href="https://github.com/saswattulo/resume-revoke" target="_blank" rel="noopener">Resume Revoke</a></h3>
           <p>Streamlit prototype that tailors a resume to a job description and renders it with a LaTeX template, producing both .tex and PDF.</p>
           <span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">LLM</span>
@@ -239,16 +259,6 @@
           <h3><a href="https://github.com/saswattulo/SecurePIX" target="_blank" rel="noopener">SecurePIX</a></h3>
           <p>Image encryption and decryption through scrambling and color-shifting, with the decryption key embedded in the image metadata for safe sharing.</p>
           <span class="tag">Python</span><span class="tag">Streamlit</span>
-        </div>
-        <div class="project">
-          <h3><a href="https://github.com/saswattulo/NyayMitra_V2.0" target="_blank" rel="noopener">NyayMitra</a></h3>
-          <p>An assistant that helps people get legal help and information in a user-friendly way.</p>
-          <span class="tag">Python</span><span class="tag">LLM</span>
-        </div>
-        <div class="project">
-          <h3><a href="https://github.com/saswattulo/CS229-Solutions" target="_blank" rel="noopener">CS229 Solutions</a></h3>
-          <p>Detailed solutions to the assignments of Stanford's CS229 (Machine Learning) course.</p>
-          <span class="tag">Jupyter</span><span class="tag">ML</span>
         </div>
         <div class="project">
           <h3><a href="https://github.com/saswattulo/Geometric-Brownian-Motion-simulation-for-BTC-USD" target="_blank" rel="noopener">GBM for BTC-USD</a></h3>
@@ -281,6 +291,9 @@
       <h2>now:</h2>
       <p>What I'm spending my time on these days:</p>
       <ul class="list">
+        <li>Running <a href="https://learning-graph-saswat.vercel.app/" target="_blank" rel="noopener">Learning Graph</a>: an MCP server that turns my Claude chats into blog posts and a knowledge graph I can query with RAG.</li>
+        <li>Researching signed-decay state space models: <a href="https://github.com/saswattulo/state-search-model" target="_blank" rel="noopener">getting Mamba-style SSMs to learn parity</a>, and figuring out why per-channel decay helps the signed variant but not split.</li>
+        <li>Shipped <a href="https://silicon-bricks-assignment-app.vercel.app/" target="_blank" rel="noopener">Plot Envelope · Bangkok</a> in 48 hours: draw a plot and see what zoning allows, in 3D, with a pass/fail checklist.</li>
         <li>Building memory for AI agents: <a href="https://github.com/saswattulo/NoMem" target="_blank" rel="noopener">NoMem</a>, and digging into how <a href="https://github.com/mem0ai/mem0" target="_blank" rel="noopener">mem0</a> does it.</li>
         <li>Voice agents that handle code-switched Hinglish.</li>
         <li>Looking for my next role in AI / ML engineering. If you're hiring, <a href="#contact">let me know</a>.</li>
@@ -293,7 +306,7 @@
       <h2>reach out:</h2>
       <p>The fastest way to reach me is email. I read everything.</p>
       <ul class="list">
-        <li><a href="mailto:tulosaswat@gmail.com">tulosaswat@gmail.com</a></li>
+        <li><a href="mailto:saswattulo@gmail.com">saswattulo@gmail.com</a></li>
         <li><a href="https://github.com/saswattulo" target="_blank" rel="noopener">saswattulo</a> on GitHub</li>
         <li><a href="https://twitter.com/TuloSaswat" target="_blank" rel="noopener">TuloSaswat</a> on Twitter / X</li>
       </ul>
