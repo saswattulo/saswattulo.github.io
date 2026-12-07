@@ -1,1035 +1,422 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="google-site-verification" content="VI-M_4XF5GkAr4K07onkDvCjPJLoTlrqaUuQhGgOCH0" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="canonical" href="https://saswattulo.github.io/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://saswattulo.github.io/" />
-  <meta property="og:title" content="Saswat Tulo — AI &amp; Data Engineer | Creator of NoMem" />
-  <meta property="og:description" content="NoMem: LLM-free, token-budgeted memory for AI agents. Plus agents, ML research and data systems." />
-  <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fbbf24'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='700' text-anchor='middle' font-family='monospace'%3ES%3C/text%3E%3C/svg%3E" />
-  <title>Saswat Tulo — AI &amp; Data Engineer | Creator of NoMem</title>
-  <meta name="description" content="Portfolio of Saswat Tulo (saswattulo) — AI & Data Engineer building NoMem (LLM-free memory for agents), multi-agent systems, SSMs, and production data pipelines." />
-  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-  <script defer src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono,ui-monospace,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.bottom-5{bottom:1.25rem}.left-0{left:0}.left-3{left:.75rem}.right-5{right:1.25rem}.top-0{top:0}.top-1\/2{top:50%}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:.5rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-auto{margin-left:auto}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.aspect-\[1200\/630\]{aspect-ratio:1200/630}.h-2{height:.5rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-72{height:18rem}.h-9{height:2.25rem}.h-full{height:100%}.w-2{width:.5rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-xl{max-width:36rem}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.origin-top-left{transform-origin:top left}.-translate-y-1\/2{--tw-translate-y:-50%}.-translate-y-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.scroll-mt-20{scroll-margin-top:5rem}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-zinc-800\/70>:not([hidden])~:not([hidden]){border-color:rgb(var(--z800)/.7)}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.scroll-smooth{scroll-behavior:smooth}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-0{border-width:0}.border-b{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.border-amber-400\/30{border-color:rgba(251,191,36,.3)}.border-amber-400\/40{border-color:rgba(251,191,36,.4)}.border-amber-400\/60{border-color:rgba(251,191,36,.6)}.border-zinc-700{--tw-border-opacity:1;border-color:rgb(var(--z700)/var(--tw-border-opacity,1))}.border-zinc-800{--tw-border-opacity:1;border-color:rgb(var(--z800)/var(--tw-border-opacity,1))}.border-zinc-800\/70{border-color:rgb(var(--z800)/.7)}.border-zinc-800\/80{border-color:rgb(var(--z800)/.8)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-amber-400\/10{background-color:rgba(251,191,36,.1)}.bg-amber-400\/15{background-color:rgba(251,191,36,.15)}.bg-amber-400\/5{background-color:rgba(251,191,36,.05)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153/var(--tw-bg-opacity,1))}.bg-purple-400{--tw-bg-opacity:1;background-color:rgb(192 132 252/var(--tw-bg-opacity,1))}.bg-sky-400{--tw-bg-opacity:1;background-color:rgb(56 189 248/var(--tw-bg-opacity,1))}.bg-zinc-800{--tw-bg-opacity:1;background-color:rgb(var(--z800)/var(--tw-bg-opacity,1))}.bg-zinc-900{--tw-bg-opacity:1;background-color:rgb(var(--z900)/var(--tw-bg-opacity,1))}.bg-zinc-900\/40{background-color:rgb(var(--z900)/.4)}.bg-zinc-900\/50{background-color:rgb(var(--z900)/.5)}.bg-zinc-900\/70{background-color:rgb(var(--z900)/.7)}.bg-zinc-950{--tw-bg-opacity:1;background-color:rgb(var(--z950)/var(--tw-bg-opacity,1))}.bg-zinc-950\/70{background-color:rgb(var(--z950)/.7)}.bg-zinc-950\/80{background-color:rgb(var(--z950)/.8)}.bg-zinc-950\/85{background-color:rgb(var(--z950)/.85)}.bg-gradient-to-b{background-image:linear-gradient(to bottom,var(--tw-gradient-stops))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-amber-400\/10{--tw-gradient-from:rgba(251,191,36,.1) var(--tw-gradient-from-position);--tw-gradient-to:rgba(251,191,36,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-zinc-900{--tw-gradient-from:rgb(var(--z900)/1) var(--tw-gradient-from-position);--tw-gradient-to:rgb(var(--z900)/0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.from-zinc-900\/80{--tw-gradient-from:rgb(var(--z900)/0.8) var(--tw-gradient-from-position);--tw-gradient-to:rgb(var(--z900)/0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-zinc-900\/70{--tw-gradient-to:rgb(var(--z900)/0.7) var(--tw-gradient-to-position)}.to-zinc-950{--tw-gradient-to:rgb(var(--z950)/1) var(--tw-gradient-to-position)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-1{padding:.25rem}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-14{padding-top:3.5rem;padding-bottom:3.5rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-4{padding-bottom:1rem}.pl-2{padding-left:.5rem}.pl-4{padding-left:1rem}.pl-8{padding-left:2rem}.pr-3{padding-right:.75rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-\[1\.12\]{line-height:1.12}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153/var(--tw-text-opacity,1))}.text-ink{--tw-text-opacity:1;color:rgb(9 9 11/var(--tw-text-opacity,1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133/var(--tw-text-opacity,1))}.text-sky-400{--tw-text-opacity:1;color:rgb(56 189 248/var(--tw-text-opacity,1))}.text-zinc-100{--tw-text-opacity:1;color:rgb(var(--z100)/var(--tw-text-opacity,1))}.text-zinc-200{--tw-text-opacity:1;color:rgb(var(--z200)/var(--tw-text-opacity,1))}.text-zinc-300{--tw-text-opacity:1;color:rgb(var(--z300)/var(--tw-text-opacity,1))}.text-zinc-400{--tw-text-opacity:1;color:rgb(var(--z400)/var(--tw-text-opacity,1))}.text-zinc-50{--tw-text-opacity:1;color:rgb(var(--z50)/var(--tw-text-opacity,1))}.text-zinc-500{--tw-text-opacity:1;color:rgb(var(--z500)/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.decoration-amber-400\/40{text-decoration-color:rgba(251,191,36,.4)}.underline-offset-2{text-underline-offset:2px}.underline-offset-4{text-underline-offset:4px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-zinc-500::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(var(--z500)/var(--tw-placeholder-opacity,1))}.placeholder-zinc-500::placeholder{--tw-placeholder-opacity:1;color:rgb(var(--z500)/var(--tw-placeholder-opacity,1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-amber-500\/5{--tw-shadow-color:rgba(245,158,11,.05);--tw-shadow:var(--tw-shadow-colored)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-200{transition-duration:.2s}.selection\:bg-amber-400 ::-moz-selection{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.selection\:bg-amber-400 ::selection{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.selection\:text-ink ::-moz-selection{--tw-text-opacity:1;color:rgb(9 9 11/var(--tw-text-opacity,1))}.selection\:text-ink ::selection{--tw-text-opacity:1;color:rgb(9 9 11/var(--tw-text-opacity,1))}.selection\:bg-amber-400::-moz-selection{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.selection\:bg-amber-400::selection{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.selection\:text-ink::-moz-selection{--tw-text-opacity:1;color:rgb(9 9 11/var(--tw-text-opacity,1))}.selection\:text-ink::selection{--tw-text-opacity:1;color:rgb(9 9 11/var(--tw-text-opacity,1))}.hover\:border-amber-400\/50:hover{border-color:rgba(251,191,36,.5)}.hover\:border-zinc-500:hover{--tw-border-opacity:1;border-color:rgb(var(--z500)/var(--tw-border-opacity,1))}.hover\:border-zinc-700:hover{--tw-border-opacity:1;border-color:rgb(var(--z700)/var(--tw-border-opacity,1))}.hover\:bg-amber-300:hover{--tw-bg-opacity:1;background-color:rgb(252 211 77/var(--tw-bg-opacity,1))}.hover\:bg-zinc-800:hover{--tw-bg-opacity:1;background-color:rgb(var(--z800)/var(--tw-bg-opacity,1))}.hover\:bg-zinc-900:hover{--tw-bg-opacity:1;background-color:rgb(var(--z900)/var(--tw-bg-opacity,1))}.hover\:text-amber-300:hover{--tw-text-opacity:1;color:rgb(252 211 77/var(--tw-text-opacity,1))}.hover\:text-amber-400:hover{--tw-text-opacity:1;color:rgb(251 191 36/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:text-zinc-100:hover{--tw-text-opacity:1;color:rgb(var(--z100)/var(--tw-text-opacity,1))}.hover\:decoration-amber-400:hover{text-decoration-color:#fbbf24}.focus\:border-amber-400:focus{--tw-border-opacity:1;border-color:rgb(251 191 36/var(--tw-border-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width:640px){.sm\:inline{display:inline}.sm\:inline-flex{display:inline-flex}.sm\:w-56{width:14rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:justify-between{justify-content:space-between}.sm\:p-10{padding:2.5rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}}@media (min-width:768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}}@media (min-width:1024px){.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-6{grid-column:span 6/span 6}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:items-center{align-items:center}}</style>
-  <style>
-    :root{--z50:250 250 250;--z100:244 244 245;--z200:228 228 231;--z300:212 212 216;--z400:161 161 170;--z500:113 113 122;--z700:63 63 70;--z800:39 39 42;--z900:24 24 27;--z950:9 9 11;}
-    html.light{--z50:9 9 11;--z100:24 24 27;--z200:39 39 42;--z300:63 63 70;--z400:82 82 91;--z500:95 95 105;--z700:212 212 216;--z800:228 228 231;--z900:255 255 255;--z950:250 250 250;}
-    html.light .text-amber-300,html.light .text-amber-400{color:#92400e}
-    html.light .text-emerald-300,html.light .text-emerald-400{color:#047857}
-    html.light .text-sky-300,html.light .text-sky-400{color:#0369a1}
-    html.light .text-rose-300,html.light .text-rose-400{color:#be123c}
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
-    body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    }
-    .font-mono-code {
-      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
-    }
-    .brand-badge {
-      display: inline-block;
-      transform: rotate(-2deg);
-      transition: transform 0.2s ease;
-    }
-    .brand-badge:hover {
-      transform: rotate(0deg) scale(1.03);
-    }
-    .glass-card {
-      backdrop-filter: blur(12px);
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="google-site-verification" content="VI-M_4XF5GkAr4K07onkDvCjPJLoTlrqaUuQhGgOCH0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Saswat Tulo — AI &amp; Data Engineer | Creator of NoMem</title>
+<meta name="description" content="Saswat Tulo (saswattulo), AI & Data Engineer. Builds NoMem, LLM-free memory for agents, plus multi-agent systems, ML research and production data pipelines." />
+<link rel="canonical" href="https://saswattulo.github.io/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://saswattulo.github.io/" />
+<meta property="og:title" content="Saswat Tulo — AI &amp; Data Engineer | Creator of NoMem" />
+<meta property="og:description" content="NoMem: LLM-free, token-budgeted memory for AI agents. Plus agents, ML research and data systems." />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f1b2d'/%3E%3Crect x='7' y='9' width='18' height='4' fill='%23ffd23f'/%3E%3Crect x='7' y='15' width='12' height='4' fill='%23fff'/%3E%3Crect x='7' y='21' width='15' height='4' fill='%23fff' opacity='.4'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#eef1f2; --sheet:#f8f9f9; --ink:#0f1b2d; --muted:#556275; --rule:#c9d1d6;
+  --cobalt:#2038d6; --mark:#ffd23f; --drop:#8a94a3;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Source Serif 4",Georgia,serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --w:1120px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--paper);color:var(--ink);font:400 1.125rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em;font-weight:800}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--ink);color:#fff;padding:8px 12px;z-index:9}
+
+/* header */
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.brand{font:800 1.05rem var(--display);text-decoration:none;letter-spacing:-.01em}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;font:500 .95rem var(--display)}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+
+/* hero */
+.hero{padding:72px 0 56px}
+.hero h1{font-size:clamp(2.8rem,7.4vw,6rem);max-width:13ch;font-variation-settings:"wdth" 90}
+.hero .lede{max-width:34em;margin:28px 0 0;font-size:1.3rem;color:var(--ink)}
+.hero .lede b{background:linear-gradient(transparent 58%,var(--mark) 58%);font-weight:600}
+.hero .meta{margin-top:20px;color:var(--muted);font-size:1rem}
+
+/* memory demo */
+.demo{margin-top:48px;background:var(--sheet);border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.demo-head{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;padding:16px 20px;border-bottom:2px solid var(--ink)}
+.demo-head h2{font-size:1.15rem;margin-right:auto}
+.demo label{font:500 .9rem var(--display);color:var(--muted)}
+.ask{display:flex;gap:10px;flex:1 1 320px}
+.ask input{flex:1;min-width:0;font:400 1rem var(--mono);padding:10px 12px;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:0}
+.ask button,.chips button{font:700 .95rem var(--display);cursor:pointer}
+.ask button{background:var(--ink);color:#fff;border:2px solid var(--ink);padding:0 18px}
+.ask button:hover{background:var(--cobalt);border-color:var(--cobalt)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px 0}
+.chips button{background:transparent;border:1.5px solid var(--rule);padding:4px 12px;color:var(--ink);border-radius:99px}
+.chips button:hover,.chips button[aria-pressed=true]{border-color:var(--ink);background:var(--mark)}
+.budget{display:flex;align-items:center;gap:14px;padding:16px 20px;flex-wrap:wrap}
+.budget input[type=range]{flex:1 1 220px;accent-color:var(--cobalt);height:28px}
+.gauge{font:500 .95rem var(--mono)}
+.bar{height:10px;margin:0 20px;background:var(--rule);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--cobalt);transition:width .35s}
+.panes{display:grid;grid-template-columns:1.1fr .9fr;border-top:2px solid var(--ink);margin-top:16px}
+.pane{padding:20px;min-width:0}
+.pane + .pane{border-left:2px solid var(--ink);background:var(--paper)}
+.pane h3{font-size:1rem;margin-bottom:12px}
+.ctx p{font-size:1.05rem;line-height:1.55;padding:8px 0;border-bottom:1px dashed var(--rule)}
+.ctx p:last-child{border:0}
+.ctx .empty{color:var(--muted);font-style:italic}
+.log{list-style:none;padding:0;font:400 .8rem/1.5 var(--mono)}
+.log li{display:grid;grid-template-columns:4.2em 1fr;gap:8px;padding:5px 0;border-bottom:1px solid var(--rule)}
+.log .k{font-weight:500}
+.log .keep .k{background:var(--mark);padding:0 4px;align-self:start;text-align:center}
+.log .skip-b .k,.log .zero .k{color:var(--drop)}
+.log .skip-b,.log .zero{color:var(--muted)}
+.log li{animation:in .25s both;animation-delay:calc(var(--i)*35ms)}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}}
+.demo-foot{padding:12px 20px;border-top:2px solid var(--ink);font-size:.9rem;color:var(--muted)}
+
+/* sections */
+section{padding:88px 0 0}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:start;border-top:2px solid var(--ink);padding-top:20px;margin-bottom:36px}
+.sec-head h2{font-size:1.5rem}
+.sec-head p{max-width:38em;color:var(--muted)}
+.prose{max-width:36em}
+.prose p+p{margin-top:1em}
+
+/* nomem */
+.nm{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.nm h3{font-size:2.2rem;margin-bottom:14px}
+.install{display:flex;align-items:center;gap:12px;margin:22px 0;background:var(--ink);color:#fff;padding:12px 16px;font:400 .95rem var(--mono);max-width:100%}
+.install code{flex:1;overflow-x:auto;white-space:nowrap}
+.install button{background:var(--mark);border:0;font:700 .85rem var(--display);padding:6px 12px;cursor:pointer;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:8px 22px;font:700 1rem var(--display)}
+.links a{text-underline-offset:5px;text-decoration-thickness:2px}
+.links a:hover{color:var(--cobalt)}
+.bench h4{font:700 1rem var(--display);margin-bottom:4px}
+.bench .sub{font-size:.85rem;color:var(--muted);margin-bottom:16px;line-height:1.4}
+.row{display:grid;grid-template-columns:150px 1fr 58px;gap:12px;align-items:center;margin:9px 0;font-size:.95rem}
+.row .t{height:22px;background:var(--rule);position:relative}
+.row .t i{position:absolute;inset:0 auto 0 0;background:var(--drop)}
+.row.me .t i{background:var(--cobalt)}
+.row.me{font-weight:600}
+.row b{font:500 .9rem var(--mono);text-align:right}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:26px;border:2px solid var(--ink)}
+.stats div{padding:12px 14px;font-size:.9rem;line-height:1.35}
+.stats div:nth-child(odd){border-right:2px solid var(--ink)}.stats div:nth-child(n+3){border-top:2px solid var(--ink)}
+.stats b{display:block;font:800 1.5rem var(--display);letter-spacing:-.01em}
+.stats s{color:var(--drop);font-size:.85rem}
+
+/* principles */
+.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.principles div{padding:18px 0;border-top:1px solid var(--rule)}
+.principles h3{font-size:1.2rem;margin-bottom:4px}
+.principles p{color:var(--muted);font-size:1rem;line-height:1.5}
+.pull{font:800 clamp(1.7rem,3.6vw,2.7rem)/1.1 var(--display);letter-spacing:-.02em;max-width:22ch;margin-bottom:28px}
+
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filters button{font:700 .95rem var(--display);padding:5px 14px;background:transparent;border:1.5px solid var(--rule);border-radius:99px;cursor:pointer;color:var(--ink)}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filters button:not([aria-pressed=true]):hover{border-color:var(--ink)}
+.proj{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.proj li{display:grid;grid-template-columns:230px 1fr 190px;gap:8px 28px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.proj h3{font-size:1.25rem;line-height:1.15}
+.proj h3 a{text-decoration:none}.proj h3 a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.badge{display:block;margin-top:6px;font:500 .78rem var(--mono);color:var(--muted)}
+.proj p{font-size:1rem;line-height:1.55}
+.proj .tags{font-size:.88rem;color:var(--muted);line-height:1.5}
+.proj .alt{margin-top:6px;font:700 .9rem var(--display)}
+.proj .alt a{margin-right:14px}
+.proj li.lead h3{font-size:1.5rem}
+
+/* experience */
+.job{display:grid;grid-template-columns:200px 1fr;gap:24px}
+.job h3{font-size:1.5rem;margin-bottom:2px}
+.job .where{color:var(--muted)}
+.job ul{margin:20px 0 0;padding:0;list-style:none;max-width:40em}
+.job li{padding:10px 0 10px 22px;border-top:1px solid var(--rule);position:relative}
+.job li::before{content:"";position:absolute;left:0;top:1.05em;width:10px;height:10px;background:var(--mark);border:1.5px solid var(--ink)}
+.job b{font-weight:600;background:linear-gradient(transparent 62%,rgba(255,210,63,.7) 62%)}
+.stack{margin-top:36px;max-width:40em}
+.stack h3{font-size:1rem;margin-bottom:8px}
+.stack span{display:inline-block;margin:0 6px 6px 0;padding:2px 11px;border:1.5px solid var(--ink);font:500 .9rem var(--display)}
+
+/* notes */
+.notes{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.notes li{border-bottom:1px solid var(--rule)}
+.notes a{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:16px 0;text-decoration:none}
+.notes a:hover h3{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.notes .d{font-size:.95rem;color:var(--muted)}
+.notes h3{font-size:1.2rem;margin-bottom:2px}
+.notes p{font-size:1rem;color:var(--muted);line-height:1.5}
+
+/* now + contact */
+.now{max-width:38em}
+.now li{margin:0 0 12px 1.1em}
+.contact{padding-bottom:96px}
+.contact .big{font:800 clamp(2rem,6vw,4.6rem)/1 var(--display);letter-spacing:-.03em;word-break:break-word}
+.contact .big a{text-decoration-thickness:4px;text-underline-offset:8px;text-decoration-color:var(--mark)}
+.contact .big a:hover{text-decoration-color:var(--cobalt)}
+.contact .links{margin-top:28px}
+footer{border-top:2px solid var(--ink);padding:20px 0 40px;font-size:.95rem;color:var(--muted)}
+
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 18px;font:700 .95rem var(--display);opacity:0;pointer-events:none;transition:.2s}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:860px){
+  nav ul{gap:14px;font-size:.88rem}nav li:nth-child(n+4){display:none}
+  .panes,.nm,.principles{grid-template-columns:1fr}
+  .pane+.pane{border-left:0;border-top:2px solid var(--ink)}
+  .sec-head,.job,.notes a{grid-template-columns:1fr;gap:6px}
+  .proj li{grid-template-columns:1fr}
+  .nm{gap:36px}
+  .demo{box-shadow:5px 5px 0 var(--ink)}
+}
+@media (max-width:480px){.row{grid-template-columns:104px 1fr 52px;font-size:.85rem}.hero{padding-top:44px}section{padding-top:64px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
 </head>
-<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-amber-400 selection:text-ink transition-colors duration-200">
-  <!-- Toast notification -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 rounded-lg border border-amber-400/40 bg-zinc-900 px-4 py-2.5 text-sm font-medium text-zinc-100 shadow-xl" role="status" aria-live="polite">
-    <i data-lucide="check-circle-2" class="h-4 w-4 text-amber-400"></i>
-    <span id="toast-msg">Copied to clipboard</span>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">Saswat Tulo</a>
+  <nav aria-label="Primary"><ul>
+    <li><a href="#nomem">NoMem</a></li><li><a href="#work">Work</a></li><li><a href="#experience">Experience</a></li>
+    <li><a href="#notes">Notes</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="main">
+<div class="wrap hero" id="top">
+  <h1>Better memory beats a bigger context window.</h1>
+  <p class="lede">I’m Saswat, an AI and data engineer. I build <b>NoMem</b>, a memory layer for agents that never calls an LLM to store anything, and I ship agents, forecasting models and data pipelines for a living.</p>
+  <p class="meta">Open to AI and ML engineering roles.</p>
+
+  <div class="demo" aria-labelledby="demo-title">
+    <div class="demo-head">
+      <h2 id="demo-title">Ask my memory</h2>
+      <form class="ask" id="askForm" role="search">
+        <label class="skip" for="q">Question</label>
+        <input id="q" type="text" value="agents" autocomplete="off" spellcheck="false" placeholder="try: pipelines, research, voice" />
+        <button type="submit">Pack context</button>
+      </form>
+    </div>
+    <div class="chips" id="chips" aria-label="Example questions"></div>
+    <div class="budget">
+      <label for="budget">Token budget</label>
+      <input id="budget" type="range" min="20" max="400" step="10" value="120" />
+      <span class="gauge" id="gauge" aria-live="polite"></span>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="fill"></i></div>
+    <div class="panes">
+      <div class="pane ctx"><h3>Context that fits</h3><div id="ctx"></div></div>
+      <div class="pane"><h3>Decision log</h3><ol class="log" id="log"></ol></div>
+    </div>
+    <p class="demo-foot">A small version of how NoMem works. Ranking is plain term matching over 17 facts about my work. No model runs, so the same question and budget always give the same answer.</p>
   </div>
+</div>
 
-  <!-- Top Navigation -->
-  <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-zinc-950/85 backdrop-blur-md">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-      <a href="#home" class="flex items-center gap-2.5 focus:outline-none">
-        <span class="brand-badge rounded bg-amber-400 px-2.5 py-1 font-mono-code text-sm font-bold tracking-tight text-ink shadow-sm">
-          SASWAT.
-        </span>
-        <span class="hidden text-xs font-medium text-zinc-400 sm:inline font-mono-code">@saswattulo</span>
-      </a>
-
-      <!-- Desktop Nav -->
-      <nav class="hidden items-center gap-6 text-sm font-medium text-zinc-400 md:flex" aria-label="Primary Navigation">
-        <a href="#nomem" class="text-amber-400 hover:text-amber-300 transition-colors font-semibold">NoMem</a>
-        <a href="#principles" class="hover:text-zinc-100 transition-colors">Philosophy</a>
-        <a href="#projects" class="hover:text-zinc-100 transition-colors">Projects</a>
-        <a href="#experience" class="hover:text-zinc-100 transition-colors">Experience</a>
-        <a href="#writing" class="hover:text-zinc-100 transition-colors">Blog</a>
-        <a href="#now" class="hover:text-zinc-100 transition-colors">Now</a>
-        <a href="#contact" class="hover:text-zinc-100 transition-colors">Contact</a>
-      </nav>
-
-      <div class="flex items-center gap-2">
-        <button id="theme-toggle" type="button" aria-label="Toggle color theme" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 hover:border-zinc-700 hover:text-zinc-100 transition-colors">
-          <i data-lucide="sun" id="theme-icon-sun" class="hidden h-4 w-4"></i>
-          <i data-lucide="moon" id="theme-icon-moon" class="h-4 w-4"></i>
-        </button>
-        <a href="https://github.com/saswattulo/NoMem" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-amber-400 px-3 py-1.5 text-xs font-semibold text-ink hover:bg-amber-300 transition-colors">
-          <i data-lucide="star" class="h-3.5 w-3.5"></i>
-          NoMem v0.4.0
-        </a>
-        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-zinc-800 bg-zinc-900 text-zinc-300 hover:text-zinc-100 md:hidden">
-          <i data-lucide="menu" class="h-4 w-4"></i>
-        </button>
+<section id="nomem"><div class="wrap">
+  <div class="sec-head"><h2>NoMem</h2><p>Open-source memory for AI agents. Apache-2.0, v0.4.0.</p></div>
+  <div class="nm">
+    <div>
+      <h3>Memory that costs nothing to write.</h3>
+      <div class="prose">
+        <p>Most agent memory layers call an LLM on every write. That adds latency and API cost, and the model quietly rewrites what the user actually said.</p>
+        <p>NoMem keeps every message verbatim in local SQLite, indexes it with deterministic rules, and builds a context that is guaranteed to fit your token budget, with a log of why each piece got in or stayed out. It has no core dependencies and adapters for Claude, OpenAI Agents, LangChain, LangGraph, LlamaIndex and CrewAI, plus an HTTP server and an MCP integration for Claude Code.</p>
+      </div>
+      <div class="install"><code>$ pip install nomem-ai</code><button type="button" data-copy="pip install nomem-ai">Copy</button></div>
+      <div class="links"><a href="https://github.com/saswattulo/NoMem" target="_blank" rel="noopener">Source on GitHub</a><a href="https://pypi.org/project/nomem-ai/" target="_blank" rel="noopener">PyPI</a></div>
+    </div>
+    <div class="bench">
+      <h4>Answer accuracy on LoCoMo</h4>
+      <p class="sub">1,540 questions. gpt-4o-mini reads and judges, 1,000-token context, temperature 0. Measured 30 Nov to 1 Dec 2026.</p>
+      <div class="row me"><span>NoMem</span><span class="t"><i style="width:73.3%"></i></span><b>73.3%</b></div>
+      <div class="row"><span>Mem0, LLM on write</span><span class="t"><i style="width:69.4%"></i></span><b>69.4%</b></div>
+      <div class="row"><span>Mem0, no LLM</span><span class="t"><i style="width:60.9%"></i></span><b>60.9%</b></div>
+      <div class="row"><span>No memory</span><span class="t"><i style="width:3.3%"></i></span><b>3.3%</b></div>
+      <div class="stats">
+        <div><b>76.0%</b>on LongMemEval, 500 questions</div>
+        <div><b>~3 ms</b>to write, with $0 in LLM calls</div>
+        <div><b>34 ms</b>median search over 100,000 messages</div>
+        <div><b>252 MB</b>peak memory <s>was 1,310 MB</s></div>
       </div>
     </div>
+  </div>
+</div></section>
 
-    <!-- Mobile Nav -->
-    <div id="mobile-menu" class="hidden border-t border-zinc-800 bg-zinc-950 px-4 py-3 md:hidden">
-      <nav class="flex flex-col gap-2 text-sm font-medium text-zinc-300">
-        <a href="#nomem" class="mobile-nav-link rounded-md px-3 py-2 text-amber-400 hover:bg-zinc-900">NoMem (Flagship)</a>
-        <a href="#principles" class="mobile-nav-link rounded-md px-3 py-2 hover:bg-zinc-900">Philosophy</a>
-        <a href="#projects" class="mobile-nav-link rounded-md px-3 py-2 hover:bg-zinc-900">Projects</a>
-        <a href="#experience" class="mobile-nav-link rounded-md px-3 py-2 hover:bg-zinc-900">Experience</a>
-        <a href="#writing" class="mobile-nav-link rounded-md px-3 py-2 hover:bg-zinc-900">Blog</a>
-        <a href="#now" class="mobile-nav-link rounded-md px-3 py-2 hover:bg-zinc-900">Now</a>
-        <a href="#contact" class="mobile-nav-link rounded-md px-3 py-2 hover:bg-zinc-900">Contact</a>
-      </nav>
+<section id="approach"><div class="wrap">
+  <div class="sec-head"><h2>How I build</h2><p>I like rebuilding systems from first principles until they click, from Stanford CS229 problem sets to state-space model kernels.</p></div>
+  <p class="pull">Models reason. Deterministic systems handle memory, evaluation and execution.</p>
+  <div class="principles">
+    <div><h3>Deterministic memory</h3><p>Retrieval and context construction are reproducible, with no extra LLM call.</p></div>
+    <div><h3>Deterministic evaluation</h3><p>Results can be verified and reproduced without leaning on a model’s judgement.</p></div>
+    <div><h3>Deterministic tool execution</h3><p>Agent actions are checked against explicit rules before they run. A model’s confidence doesn’t make an action safe.</p></div>
+    <div><h3>Traceable decisions</h3><p>Every decision records why something was allowed, blocked or selected.</p></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="sec-head"><h2>Work</h2><p>Fourteen projects, from production SaaS to research code. Source for all of them is on <a href="https://github.com/saswattulo" target="_blank" rel="noopener">GitHub</a>.</p></div>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <ul class="proj" id="proj"></ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="sec-head"><h2>Experience</h2><p>Measured results from production work.</p></div>
+  <div class="job">
+    <div><span class="where">Sep 2024 to now</span></div>
+    <div>
+      <h3>Data &amp; AI Engineer</h3>
+      <p class="where">StratLytics Consulting Private Limited. I lead a team of 3 developers.</p>
+      <ul>
+        <li>Shipped multi-agent workflows that drove <b>+20% lead generation</b>, and RAG and vector search used by about <b>1,000 people</b>.</li>
+        <li>Built demand forecasting models with <b>+11% accuracy</b>, estimated to cut excess inventory by $12M.</li>
+        <li>Built the backend of a Model Risk Management SaaS, cutting manual validation time by <b>30%</b>.</li>
+        <li>Wrote Flask and SQLAlchemy APIs over dbt and Snowflake that process <b>2M+ records a day</b> and cut manual reporting by 25%.</li>
+        <li>Containerized services (<b>40% faster deployments</b>) and tracked compute and API usage, estimated to lower LLM and cloud spend by 20 to 30%.</li>
+      </ul>
+      <div class="stack"><h3>Day-to-day stack</h3>
+        <span>Python</span><span>SQLite</span><span>Postgres</span><span>Snowflake</span><span>dbt</span><span>PyTorch</span><span>LangGraph</span><span>MCP</span><span>Qdrant</span><span>FastAPI</span><span>Next.js</span><span>TypeScript</span>
+      </div>
     </div>
-  </header>
+  </div>
+</div></section>
 
-  <main class="mx-auto max-w-6xl px-4 sm:px-6">
-    <!-- HERO SECTION (Centered on NoMem + Saswat) -->
-    <section id="home" class="py-12 sm:py-16">
-      <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
-        <div class="min-w-0 lg:col-span-7 space-y-5">
-          <div class="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-medium text-amber-300 font-mono-code">
-            <span class="h-2 w-2 rounded-full bg-amber-400 animate-pulse"></span>
-            Data &amp; AI Engineer · Creator of NoMem
-          </div>
+<section id="notes"><div class="wrap">
+  <div class="sec-head"><h2>Notes</h2><p>Technical write-ups from my Learning Graph, October 2026. <a href="https://learning-graph-saswat.vercel.app/u/saswat" target="_blank" rel="noopener">All posts</a>.</p></div>
+  <ul class="notes">
+    <li><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/ed3bcffc-e13f-473c-b744-6095e1f29a97" target="_blank" rel="noopener"><span class="d">Audio and LLMs</span><span><h3>LLM-based audio models</h3><p>Tokenizing speech, real-time voice pipelines and end-to-end multimodal audio architectures.</p></span></a></li>
+    <li><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/3f73a8ec-9a15-44f3-9d1c-d0129223570c" target="_blank" rel="noopener"><span class="d">NLP</span><span><h3>Diachronic embeddings</h3><p>Measuring semantic change across time slices with aligned vector spaces.</p></span></a></li>
+    <li><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/beead5d7-bf48-4203-bdce-a338650b64e5" target="_blank" rel="noopener"><span class="d">Information theory</span><span><h3>Entropy, KL divergence and perplexity</h3><p>How cross-entropy loss, KL divergence and language model perplexity connect.</p></span></a></li>
+    <li><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/af87e028-36bb-467e-9bc8-a90616da9809" target="_blank" rel="noopener"><span class="d">Systems</span><span><h3>Python concurrency</h3><p>Threading, multiprocessing and asyncio compared.</p></span></a></li>
+    <li><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/5203527a-175d-4576-9808-880410529c7b" target="_blank" rel="noopener"><span class="d">Tools</span><span><h3>RSVP PDF reader</h3><p>A mobile RSVP reader for PDFs.</p></span></a></li>
+    <li><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/d2d0532b-67f3-4565-9258-db54273dba0b" target="_blank" rel="noopener"><span class="d">Supply chain</span><span><h3>Cycle stock</h3><p>Notes on supply chain cycle stock.</p></span></a></li>
+  </ul>
+</div></section>
 
-          <h1 class="text-3xl font-extrabold tracking-tight text-zinc-50 sm:text-5xl leading-[1.12]">
-            Building <span class="text-amber-400">deterministic memory</span>, AI agents &amp; production ML systems.
-          </h1>
+<section id="now"><div class="wrap">
+  <div class="sec-head"><h2>Now</h2><p>Updated December 2026.</p></div>
+  <ul class="now">
+    <li>Shipping NoMem v0.4.0 with faster SQLite indexing and 100k-message scaling.</li>
+    <li>Researching signed-decay SSMs: negative-eigenvalue Mamba-2 on chunked SSD.</li>
+    <li>Running the Learning Graph MCP server and improving my Hinglish voice agent.</li>
+    <li>Looking for AI and ML engineering roles. I’m happy to talk about LLMs, agent memory and data systems.</li>
+  </ul>
+</div></section>
 
-          <p class="max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
-            I’m <strong class="text-zinc-200">Saswat Tulo</strong>, an AI &amp; Data Engineer.
-            I believe <em>better memory beats a bigger context window</em>—and I’m currently building
-            <a href="#nomem" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 hover:decoration-amber-400">NoMem</a>,
-            an LLM-free memory layer for agents that beat Mem0 on LoCoMo with zero LLM calls to store.
-          </p>
+<section id="contact" class="contact"><div class="wrap">
+  <div class="sec-head"><h2>Contact</h2><p>Write to me about NoMem, multi-agent systems, data engineering or a role.</p></div>
+  <p class="big"><a href="mailto:saswattulo@gmail.com">saswattulo@gmail.com</a></p>
+  <div class="links">
+    <a href="https://github.com/saswattulo" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/saswattulo" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://x.com/TuloSaswat" target="_blank" rel="noopener">X</a>
+    <a href="https://www.kaggle.com/saswattulo" target="_blank" rel="noopener">Kaggle</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Saswat Tulo. “Let the repos talk about me.”</div></footer>
+<div id="toast" role="status"></div>
 
-          <div class="flex flex-wrap items-center gap-3 pt-1">
-            <a href="#nomem" class="inline-flex items-center gap-2 rounded-lg bg-amber-400 px-4 py-2.5 text-sm font-semibold text-ink hover:bg-amber-300 transition-colors">
-              Explore NoMem Benchmarks
-              <i data-lucide="arrow-down-right" class="h-4 w-4"></i>
-            </a>
-            <a href="#projects" class="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900 px-4 py-2.5 text-sm font-semibold text-zinc-200 hover:border-zinc-700 hover:bg-zinc-800 transition-colors">
-              View All 14 Projects
-            </a>
-            <a href="https://github.com/saswattulo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-950 px-3.5 py-2.5 text-sm font-medium text-zinc-300 hover:border-zinc-700 hover:text-white transition-colors">
-              <i data-lucide="github" class="h-4 w-4"></i>
-              GitHub
-            </a>
-          </div>
-        </div>
+<script>
+const FACTS=[
+ {t:"NoMem stores every message verbatim in local SQLite. Writing takes about 3 ms and makes zero LLM calls.",k:"nomem memory sqlite write storage llm agents"},
+ {t:"NoMem scores 73.3% on LoCoMo against 69.4% for Mem0 with an LLM on every write, at $0 in LLM cost to store.",k:"nomem memory benchmark locomo mem0 accuracy llm"},
+ {t:"On LongMemEval (500 questions) NoMem scores 76.0%. Running Mem0 there would cost an estimated $210.",k:"nomem memory benchmark longmemeval accuracy mem0 cost"},
+ {t:"With 100,000 stored messages, NoMem searches in 34 ms median and peaks at 252 MB of memory, down 81%.",k:"nomem scaling performance latency speed search memory"},
+ {t:"NoMem packs context to an exact token budget and keeps a decision log of what was kept and dropped.",k:"nomem context budget tokens log deterministic transparency"},
+ {t:"NoMem has adapters for Claude, OpenAI Agents SDK, LangChain, LangGraph, LlamaIndex and CrewAI, plus an HTTP server and MCP.",k:"nomem integrations adapters mcp langchain langgraph crewai llamaindex agents"},
+ {t:"Learning Graph is an MCP server for Claude. It extracts concepts from chats, writes posts, dedupes with Qdrant and answers with grounded RAG.",k:"learning graph mcp rag qdrant blog claude agents"},
+ {t:"Signed-decay SSMs: negative-decay Mamba-2 through a gauge transform. It matches the sequential scan to 5e-16 and trains up to 57x faster at length 2048.",k:"research ssm mamba pytorch kernels ml paper"},
+ {t:"At StratLytics I lead a team of 3 and shipped multi-agent workflows that lifted lead generation 20%, plus RAG search used by about 1,000 people.",k:"experience work job hire stratlytics agents rag multi-agent team lead"},
+ {t:"My demand forecasting models gained 11% accuracy, estimated to cut excess inventory by $12M.",k:"forecasting ml demand model work experience hire inventory"},
+ {t:"I built Flask and SQLAlchemy APIs over dbt and Snowflake handling 2M+ records a day, which cut manual reporting by 25%.",k:"data pipelines pipeline snowflake dbt api engineering experience records"},
+ {t:"Containerizing services cut deployment time 40%, and usage tracking lowered LLM and cloud spend an estimated 20 to 30%.",k:"docker containers infrastructure cost deployment devops experience"},
+ {t:"My Hinglish voice agent understands and speaks natural Hinglish.",k:"voice hinglish speech agents audio"},
+ {t:"GratiPad is a live gratitude journal with FastAPI, Next.js and Flutter, encrypted entries, offline sync and paid plans.",k:"saas product fullstack gratipad flutter nextjs fastapi web android"},
+ {t:"Plot Envelope was a 48-hour build that turns Bangkok zoning rules into a deterministic rules engine with a 3D massing envelope.",k:"rules engine geospatial 3d deterministic bangkok fullstack"},
+ {t:"I solved Stanford CS229 problem sets from scratch and like rebuilding systems from first principles.",k:"learning ml cs229 math first principles research"},
+ {t:"I'm open to AI and ML engineering roles, and happy to talk about LLMs, agent memory and data systems.",k:"hire job role roles open contact available work email"}
+].map((f,i)=>({...f,id:i+1,tok:Math.ceil(f.t.split(/\s+/).length*1.35)}));
+const STOP=new Set("a an the of for and or to in on at is are do does what how i you me my your with about tell can who why".split(" "));
+const stem=w=>w.replace(/(ing|es|s)$/,"");
+const terms=q=>[...new Set(q.toLowerCase().split(/[^a-z0-9]+/).filter(w=>w&&!STOP.has(w)).map(stem))];
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
 
-        <!-- Hero Right: Flagship NoMem Quick Card -->
-        <div class="min-w-0 lg:col-span-5">
-          <div class="rounded-2xl border border-amber-400/30 bg-gradient-to-b from-zinc-900 to-zinc-950 p-6 shadow-2xl shadow-amber-500/5">
-            <div class="flex items-center justify-between gap-2 pb-4 border-b border-zinc-800">
-              <div class="flex items-center gap-2">
-                <span class="rounded bg-amber-400/15 px-2 py-0.5 font-mono-code text-xs font-semibold text-amber-300">FLAGSHIP · v0.4.0</span>
-                <span class="font-mono-code text-xs text-zinc-400">Apache-2.0</span>
-              </div>
-              <a href="https://github.com/saswattulo/NoMem" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-zinc-400 hover:text-amber-400 transition-colors">
-                saswattulo/NoMem
-                <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
-              </a>
-            </div>
+function run(){
+  const q=$("q").value, budget=+$("budget").value, T=terms(q);
+  const scored=FACTS.map(f=>{
+    const words=(f.k+" "+f.t.toLowerCase()).split(/[^a-z0-9]+/).map(stem);
+    const kw=f.k.split(" ").map(stem);
+    let s=0;T.forEach(t=>{if(kw.includes(t))s+=2;else if(words.includes(t))s+=1});
+    return {...f,s};
+  }).sort((a,b)=>b.s-a.s||a.id-b.id);
+  let used=0,ign=0,kept=[],log=[];
+  for(const f of scored){
+    if(f.s===0){ign++;continue}
+    if(used+f.tok<=budget){used+=f.tok;kept.push(f);log.push(["kept",`#${f.id} score ${f.s}, +${f.tok} tokens (${used}/${budget})`,"keep"])}
+    else log.push(["dropped",`#${f.id} score ${f.s}, needs ${f.tok}, only ${budget-used} left`,"skip-b"])
+  }
+  if(ign)log.push(["ignored",`${ign} facts with no matching term`,"zero"]);
+  $("ctx").innerHTML=kept.length?kept.map(f=>`<p>${esc(f.t)}</p>`).join(""):`<p class="empty">${T.length?"Nothing matched. Try a word like agents, pipelines, research or hire.":"Type a question to pack a context."}</p>`;
+  $("log").innerHTML=(T.length?[["query","terms: "+T.join(", "),"zero"]]:[]).concat(log).slice(0,40)
+    .map(([k,m,c],i)=>`<li class="${c}" style="--i:${i}"><span class="k">${k}</span><span>${m}</span></li>`).join("");
+  $("gauge").textContent=`${used} / ${budget} tokens`;
+  $("fill").style.width=(used/budget*100)+"%";
+  document.querySelectorAll("#chips button").forEach(b=>b.setAttribute("aria-pressed",b.textContent===q.trim()));
+}
+["agents","data pipelines","research","voice","hire me","benchmarks"].forEach(c=>{
+  const b=document.createElement("button");b.type="button";b.textContent=c;
+  b.onclick=()=>{$("q").value=c;run()};$("chips").appendChild(b)});
+$("askForm").addEventListener("submit",e=>{e.preventDefault();run()});
+$("budget").addEventListener("input",run);
+run();
 
-            <div class="mt-4 space-y-3">
-              <h2 class="text-xl font-bold text-zinc-50">NoMem — Not Only Memory</h2>
-              <p class="text-sm text-zinc-400 leading-relaxed">
-                LLM-free memory for AI agents. Stores every message verbatim in local-first SQLite, indexes with deterministic rules, and builds a context guaranteed to fit your token budget—with a full decision log.
-              </p>
+/* projects */
+const P=[
+ ["NoMem","Flagship, v0.4.0","agents","LLM-free deterministic memory for agents. Local SQLite, ~3 ms writes, token-budgeted context with a decision log.","Python, SQLite, MCP","https://github.com/saswattulo/NoMem",[["PyPI","https://pypi.org/project/nomem-ai/"]],1],
+ ["Learning Graph","Live","agents","Custom MCP server for Claude that extracts concepts from chats, writes posts, dedupes with Qdrant and powers grounded RAG.","MCP, RAG, Qdrant, Postgres","https://learning-graph-saswat.vercel.app",[["Blog","https://learning-graph-saswat.vercel.app/u/saswat"]],1],
+ ["Signed-decay SSMs","Research","ml","Negative-decay Mamba-2 through a gauge transform on the chunked SSD kernel. Matches the sequential scan to 5e-16, trains up to 57x faster at L=2048.","PyTorch, Mamba, kernels","https://github.com/saswattulo/state-search-model",[],1],
+ ["GratiPad","Live SaaS, web and Android","fullstack","Gratitude journal with paid plans, encrypted entries, offline sync, a FastAPI backend, Next.js web, Flutter Android and an AI coach.","FastAPI, Next.js, Flutter","https://gratipad.com",[],1],
+ ["Plot Envelope, Bangkok","Live, 48-hour build","fullstack","Bangkok zoning and building rules as a deterministic rules engine, with a 3D massing envelope and a pass/fail checklist.","Geospatial, 3D, rules engine","https://silicon-bricks-assignment-app.vercel.app/",[["Code","https://github.com/saswattulo/silicon-bricks-assignment"]]],
+ ["AgentStack","Open source","agents","Multi-user RAG and voice agent stack with LangGraph hybrid retrieval, Groq fallback, and Phoenix, Prometheus and Grafana observability.","LangGraph, FastAPI, Qdrant","https://github.com/saswattulo/agentstack",[]],
+ ["Hinglish Voice Agent","Voice","agents","Conversational voice agent that understands and speaks natural Hinglish.","Python, voice","https://github.com/saswattulo/hinglish-voice-agent",[]],
+ ["bookworm","PyPI: bookworm_genai","tools","Natural-language bookmark search across Chrome, Firefox and Brave, using a DuckDB vector store and an LLM.","Python, DuckDB, CLI","https://github.com/saswattulo/bookworm",[]],
+ ["NyayMitra V2.0","NLP chatbot","agents","Legal assistance chatbot using vector search to make legal information easier to reach.","Python, Streamlit, NLP","https://github.com/saswattulo/NyayMitra_V2.0",[]],
+ ["RPS","Reinforcement learning","ml","Rock Paper Scissors against an adaptive Q-learning agent.","TypeScript, Next.js, MongoDB","https://github.com/saswattulo/RPS",[]],
+ ["Resume Revoke","Prototype","tools","Streamlit prototype that tailors resumes to job descriptions and renders clean .tex and PDF files.","Python, LaTeX, LLM","https://github.com/saswattulo/resume-revoke",[]],
+ ["SecurePIX","MIT","tools","Image encryption and decryption by pixel scrambling and colour shifting, with the key embedded in metadata.","Python, Streamlit","https://github.com/saswattulo/SecurePIX",[]],
+ ["CS229 Solutions","Coursework","ml","Stanford CS229 machine learning problem sets, implemented from scratch.","Jupyter, ML, math","https://github.com/saswattulo/CS229-Solutions",[]],
+ ["GBM for BTC-USD","Quant","ml","Geometric Brownian Motion price simulation for BTC-USD from yfinance history.","Jupyter, finance","https://github.com/saswattulo/Geometric-Brownian-Motion-simulation-for-BTC-USD",[]]
+];
+const CATS=[["all","All"],["agents","Agents and memory"],["ml","ML and research"],["fullstack","Full-stack"],["tools","Tools"]];
+let cat="all";
+function drawProj(){
+  $("proj").innerHTML=P.filter(p=>cat==="all"||p[2]===cat).map(p=>`<li${p[7]?' class="lead"':''}>
+    <div><h3><a href="${p[5]}" target="_blank" rel="noopener">${esc(p[0])}</a></h3><span class="badge">${esc(p[1])}</span></div>
+    <div><p>${esc(p[3])}</p>${p[6].length?`<div class="alt">${p[6].map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div>`:""}</div>
+    <div class="tags">${esc(p[4])}</div></li>`).join("");
+  document.querySelectorAll("#filters button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cat));
+}
+CATS.forEach(([c,l])=>{const b=document.createElement("button");b.type="button";b.dataset.c=c;
+  b.textContent=l+" ("+(c==="all"?P.length:P.filter(p=>p[2]===c).length)+")";
+  b.onclick=()=>{cat=c;drawProj()};$("filters").appendChild(b)});
+drawProj();
 
-              <div class="grid grid-cols-3 gap-2.5 pt-2">
-                <div class="rounded-lg border border-zinc-800 bg-zinc-900/70 p-3">
-                  <div class="font-mono-code text-lg font-bold text-amber-400">73.3%</div>
-                  <div class="text-[11px] text-zinc-400">LoCoMo (vs 69.4% Mem0)</div>
-                </div>
-                <div class="rounded-lg border border-zinc-800 bg-zinc-900/70 p-3">
-                  <div class="font-mono-code text-lg font-bold text-emerald-400">76.0%</div>
-                  <div class="text-[11px] text-zinc-400">LongMemEval (500 q)</div>
-                </div>
-                <div class="rounded-lg border border-zinc-800 bg-zinc-900/70 p-3">
-                  <div class="font-mono-code text-lg font-bold text-sky-400">~3 ms</div>
-                  <div class="text-[11px] text-zinc-400">Disk write · $0 LLM</div>
-                </div>
-              </div>
-
-              <div class="mt-3 flex items-center justify-between rounded-lg border border-zinc-800 bg-zinc-950 px-3 py-2 font-mono-code text-xs text-zinc-300">
-                <span>$ pip install nomem-ai</span>
-                <button type="button" data-copy="pip install nomem-ai" class="copy-btn rounded px-2 py-1 text-zinc-400 hover:bg-zinc-800 hover:text-amber-400 transition-colors" title="Copy install command">
-                  Copy
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DEDICATED NOMEM DEEP-DIVE & BENCHMARKS SECTION -->
-    <section id="nomem" class="scroll-mt-20 border-t border-zinc-800/80 py-14">
-      <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between mb-8">
-        <div>
-          <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">01 / Flagship Project</div>
-          <h2 class="mt-1 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">NoMem: What It Solves &amp; Verified Numbers</h2>
-          <p class="mt-2 max-w-3xl text-sm text-zinc-400 sm:text-base">
-            Most agent memory layers fire an LLM call on every write, adding latency, API cost, and silent lossy compression.
-            NoMem replaces write-time LLM calls with deterministic indexing over SQLite, zero core dependencies, and an auditable token-budgeted context builder.
-          </p>
-        </div>
-        <div class="flex shrink-0 items-center gap-2">
-          <a href="https://github.com/saswattulo/NoMem" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg border border-zinc-700 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-zinc-200 hover:border-amber-400/50 hover:text-amber-300 transition-colors">
-            <i data-lucide="book-open" class="h-3.5 w-3.5"></i>
-            Read Docs &amp; Benchmarks
-          </a>
-        </div>
-      </div>
-
-      <!-- Problem -> Solution -> Integrations Strip -->
-      <div class="grid gap-4 md:grid-cols-3 mb-8">
-        <div class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="flex items-center gap-2 text-sm font-semibold text-zinc-100">
-            <i data-lucide="shield-alert" class="h-4 w-4 text-rose-400"></i>
-            The Problem
-          </div>
-          <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
-            LLM-backed memory systems (like Mem0 with <code class="font-mono-code text-xs text-zinc-300">infer=True</code>) make 1 LLM call per <code class="font-mono-code text-xs text-zinc-300">add()</code>—costing $2.34 for 3,011 calls on LoCoMo and ~$210 on LongMemEval—while still risking context overflow or opaque retrieval.
-          </p>
-        </div>
-        <div class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="flex items-center gap-2 text-sm font-semibold text-zinc-100">
-            <i data-lucide="cpu" class="h-4 w-4 text-amber-400"></i>
-            The NoMem Architecture
-          </div>
-          <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
-            Stores every message verbatim in SQLite (~3 ms writes, zero LLM calls), ranks deterministically (with optional <code class="font-mono-code text-xs text-zinc-300">[embed]</code> Model2Vec CPU ranker), and packs context to fit your exact token budget with a decision log.
-          </p>
-        </div>
-        <div class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="flex items-center gap-2 text-sm font-semibold text-zinc-100">
-            <i data-lucide="plug" class="h-4 w-4 text-emerald-400"></i>
-            Drop-in Ecosystem
-          </div>
-          <p class="mt-2 text-sm text-zinc-400 leading-relaxed">
-            Adapters for Claude API, OpenAI Agents SDK, LangChain, LangGraph, LlamaIndex, and CrewAI, plus an HTTP server (<code class="font-mono-code text-xs text-zinc-300">nomem serve</code> on <code class="font-mono-code text-xs text-zinc-300">:8420</code>) and Claude Code MCP integration (<code class="font-mono-code text-xs text-zinc-300">[mcp]</code>).
-          </p>
-        </div>
-      </div>
-
-      <!-- Interactive Benchmark Panel -->
-      <div class="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 sm:p-6">
-        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6">
-          <div>
-            <h3 class="text-lg font-bold text-zinc-100">Benchmark &amp; Scaling Results (v0.4.0)</h3>
-            <p class="text-xs text-zinc-400 mt-0.5">
-              Measured 2026-11-30 to 2026-12-01 · <code class="font-mono-code">gpt-4o-mini</code> reader &amp; judge · 1,000-token context · temp 0 · 95% paired bootstrap CIs
-            </p>
-          </div>
-          <div class="inline-flex rounded-lg border border-zinc-800 bg-zinc-950 p-1" role="tablist" aria-label="Benchmark view">
-            <button id="tab-accuracy" type="button" role="tab" aria-selected="true" aria-controls="view-accuracy" class="bench-tab rounded-md bg-amber-400 px-3 py-1.5 text-xs font-semibold text-ink transition-colors">
-              Accuracy (LoCoMo &amp; LongMemEval)
-            </button>
-            <button id="tab-scaling" type="button" role="tab" aria-selected="false" aria-controls="view-scaling" class="bench-tab rounded-md px-3 py-1.5 text-xs font-semibold text-zinc-400 hover:text-zinc-100 transition-colors">
-              100k-Msg Scaling
-            </button>
-          </div>
-        </div>
-
-        <!-- View 1: Accuracy -->
-        <div id="view-accuracy" class="grid gap-6 lg:grid-cols-12 lg:items-center">
-          <div class="min-w-0 lg:col-span-6">
-            <div class="relative h-72 w-full">
-              <canvas id="nomemAccuracyChart"></canvas>
-            </div>
-          </div>
-          <div class="min-w-0 lg:col-span-6 overflow-x-auto">
-            <table class="w-full text-left text-xs sm:text-sm border-collapse">
-              <thead>
-                <tr class="border-b border-zinc-800 text-zinc-400 font-mono-code text-xs">
-                  <th class="py-2.5 pr-3 font-medium">System</th>
-                  <th class="py-2.5 px-2 font-medium">LLM / Store</th>
-                  <th class="py-2.5 px-2 font-medium">LoCoMo (1,540 q)</th>
-                  <th class="py-2.5 pl-2 font-medium">LongMemEval (500 q)</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-zinc-800/70">
-                <tr class="bg-amber-400/5">
-                  <td class="py-2.5 pr-3 font-semibold text-amber-300">NoMem <code class="font-mono-code text-xs">search</code>, packed</td>
-                  <td class="py-2.5 px-2 text-emerald-400 font-mono-code text-xs">none ($0)</td>
-                  <td class="py-2.5 px-2 font-bold text-zinc-100">73.3% <span class="text-[11px] font-normal text-zinc-400">(71.0–75.5)</span></td>
-                  <td class="py-2.5 pl-2 font-bold text-zinc-100">76.0% <span class="text-[11px] font-normal text-zinc-400">(72.2–79.6)</span></td>
-                </tr>
-                <tr>
-                  <td class="py-2.5 pr-3 font-medium text-zinc-200">NoMem <code class="font-mono-code text-xs">build_context()</code></td>
-                  <td class="py-2.5 px-2 text-emerald-400 font-mono-code text-xs">none ($0)</td>
-                  <td class="py-2.5 px-2 font-semibold text-zinc-200">72.0% <span class="text-[11px] font-normal text-zinc-400">(69.7–74.2)</span></td>
-                  <td class="py-2.5 pl-2 font-semibold text-zinc-200">74.2%</td>
-                </tr>
-                <tr>
-                  <td class="py-2.5 pr-3 text-zinc-300">Mem0 OSS (<code class="font-mono-code text-xs">infer=True</code>)</td>
-                  <td class="py-2.5 px-2 text-rose-400 font-mono-code text-xs">1/add (3,011 · $2.34)</td>
-                  <td class="py-2.5 px-2 text-zinc-300">69.4% <span class="text-[11px] text-zinc-500">(67.1–71.8)</span></td>
-                  <td class="py-2.5 pl-2 text-zinc-500 italic">not run (~$210)</td>
-                </tr>
-                <tr>
-                  <td class="py-2.5 pr-3 text-zinc-300">Mem0 OSS (<code class="font-mono-code text-xs">infer=False</code>)</td>
-                  <td class="py-2.5 px-2 text-zinc-400 font-mono-code text-xs">none</td>
-                  <td class="py-2.5 px-2 text-zinc-300">60.9% <span class="text-[11px] text-zinc-500">(58.4–63.4)</span></td>
-                  <td class="py-2.5 pl-2 text-zinc-300">70.4% <span class="text-[11px] text-zinc-500">(66.4–74.4)</span></td>
-                </tr>
-                <tr>
-                  <td class="py-2.5 pr-3 text-zinc-500">No memory (baseline)</td>
-                  <td class="py-2.5 px-2 text-zinc-500 font-mono-code text-xs">none</td>
-                  <td class="py-2.5 px-2 text-zinc-500">3.3%</td>
-                  <td class="py-2.5 pl-2 text-zinc-500">9.2%</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- View 2: 100k-Msg Scaling -->
-        <div id="view-scaling" class="hidden grid gap-6 lg:grid-cols-12 lg:items-center">
-          <div class="min-w-0 lg:col-span-6">
-            <div class="relative h-72 w-full">
-              <canvas id="nomemScalingChart"></canvas>
-            </div>
-          </div>
-          <div class="min-w-0 lg:col-span-6 space-y-4">
-            <div class="rounded-xl border border-zinc-800 bg-zinc-950/70 p-4">
-              <div class="text-xs font-mono-code text-zinc-400 uppercase">1 User · 100,000 Messages (main 2026-12-01 → v0.4.0)</div>
-              <div class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
-                <div class="rounded-lg border border-zinc-800 bg-zinc-900 p-3">
-                  <div class="text-xs text-zinc-400">search(k=10) p50 / p95</div>
-                  <div class="mt-1 font-mono-code text-base font-bold text-amber-400">34 / 59 ms</div>
-                  <div class="text-[11px] text-zinc-500">down from 93 / 202 ms</div>
-                </div>
-                <div class="rounded-lg border border-zinc-800 bg-zinc-900 p-3">
-                  <div class="text-xs text-zinc-400">build_context() p50 / p95</div>
-                  <div class="mt-1 font-mono-code text-base font-bold text-emerald-400">55 / 78 ms</div>
-                  <div class="text-[11px] text-zinc-500">down from 215 / 342 ms</div>
-                </div>
-                <div class="rounded-lg border border-zinc-800 bg-zinc-900 p-3">
-                  <div class="text-xs text-zinc-400">Peak Reader RSS</div>
-                  <div class="mt-1 font-mono-code text-base font-bold text-sky-400">252 MB</div>
-                  <div class="text-[11px] text-zinc-500">down from 1,310 MB (-81%)</div>
-                </div>
-              </div>
-            </div>
-            <p class="text-xs text-zinc-400 leading-relaxed">
-              Even at 100,000 stored messages for a single user, NoMem v0.4.0 completes <code class="font-mono-code text-zinc-300">search(k=10)</code> in 34 ms median (59 ms p95) and keeps peak reader memory at 252 MB—an 80.8% reduction from 1,310 MB.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="principles" class="scroll-mt-20 border-t border-zinc-800/80 py-14">
-      <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">Core Philosophy</div>
-      <h2 class="mt-1 max-w-3xl text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">LLMs handle reasoning. Deterministic systems handle memory, evaluation and execution boundaries.</h2>
-      <p class="mt-3 max-w-3xl text-sm text-zinc-400 sm:text-base">The goal: deterministic infrastructure as capable and reliable as its LLM-powered counterparts, without depending on an LLM to establish its own correctness.</p>
-      <ol class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <li class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="font-mono-code text-xs text-amber-400">01</div>
-          <h3 class="mt-1 text-sm font-semibold text-zinc-100">Deterministic memory</h3>
-          <p class="mt-2 text-sm leading-relaxed text-zinc-400">Retrieval and context construction use predictable, reproducible mechanisms, with no extra LLM call.</p>
-        </li>
-        <li class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="font-mono-code text-xs text-amber-400">02</div>
-          <h3 class="mt-1 text-sm font-semibold text-zinc-100">Deterministic evaluations</h3>
-          <p class="mt-2 text-sm leading-relaxed text-zinc-400">Results should be independently verifiable, explainable and reproducible, not resting entirely on model judgement.</p>
-        </li>
-        <li class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="font-mono-code text-xs text-amber-400">03</div>
-          <h3 class="mt-1 text-sm font-semibold text-zinc-100">Deterministic tool execution</h3>
-          <p class="mt-2 text-sm leading-relaxed text-zinc-400">Agent actions are checked against explicit rules before they run. A model’s confidence or intent doesn’t make an action safe.</p>
-        </li>
-        <li class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="font-mono-code text-xs text-amber-400">04</div>
-          <h3 class="mt-1 text-sm font-semibold text-zinc-100">Transparency</h3>
-          <p class="mt-2 text-sm leading-relaxed text-zinc-400">Every decision is traceable: why something was allowed, blocked or selected.</p>
-        </li>
-        <li class="rounded-xl border border-zinc-800 bg-zinc-900/50 p-5">
-          <div class="font-mono-code text-xs text-amber-400">05</div>
-          <h3 class="mt-1 text-sm font-semibold text-zinc-100">Open source</h3>
-          <p class="mt-2 text-sm leading-relaxed text-zinc-400">These systems should be accessible, testable and useful to the wider engineering community.</p>
-        </li>
-      </ol>
-    </section>
-
-    <!-- PROJECTS SECTION -->
-    <section id="projects" class="scroll-mt-20 border-t border-zinc-800/80 py-14">
-      <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between mb-8">
-        <div>
-          <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">02 / Selected Work</div>
-          <h2 class="mt-1 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">Projects</h2>
-          <p class="mt-1 text-sm text-zinc-400">NoMem is pinned first, followed by AI systems, ML research, and full-stack builds.</p>
-        </div>
-
-        <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
-          <div class="relative">
-            <i data-lucide="search" class="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-zinc-500"></i>
-            <input id="project-search" type="search" placeholder="Filter projects or tech..." class="w-full sm:w-56 rounded-lg border border-zinc-800 bg-zinc-900 py-1.5 pl-8 pr-3 text-xs text-zinc-100 placeholder-zinc-500 focus:border-amber-400 focus:outline-none" />
-          </div>
-        </div>
-      </div>
-
-      <!-- Category Filter Pills -->
-      <div class="mb-6 flex flex-wrap gap-2" id="project-filters">
-        <button type="button" data-filter="all" class="filter-pill rounded-full bg-amber-400 px-3.5 py-1.5 text-xs font-semibold text-ink transition-colors">All (14)</button>
-        <button type="button" data-filter="agents" class="filter-pill rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 transition-colors">Agents &amp; Memory</button>
-        <button type="button" data-filter="ml" class="filter-pill rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 transition-colors">ML &amp; Research</button>
-        <button type="button" data-filter="fullstack" class="filter-pill rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 transition-colors">Full-Stack &amp; SaaS</button>
-        <button type="button" data-filter="tools" class="filter-pill rounded-full border border-zinc-800 bg-zinc-900 px-3.5 py-1.5 text-xs font-medium text-zinc-300 hover:border-zinc-700 transition-colors">Tools &amp; Security</button>
-      </div>
-
-      <noscript><p class="text-sm text-zinc-400">See all projects on <a class="underline" href="https://github.com/saswattulo">GitHub</a>.</p></noscript>
-      <div id="projects-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
-      <p id="projects-empty" class="hidden py-8 text-center text-sm text-zinc-500">No projects matched your filter.</p>
-    </section>
-
-    <!-- EXPERIENCE & FACTS SECTION -->
-    <section id="experience" class="scroll-mt-20 border-t border-zinc-800/80 py-14">
-      <div class="grid gap-8 lg:grid-cols-12">
-        <div class="min-w-0 lg:col-span-7">
-          <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">03 / Experience</div>
-          <h2 class="mt-1 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">Engineering Impact</h2>
-
-          <div class="mt-6 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
-            <div class="flex flex-wrap items-start justify-between gap-2">
-              <div>
-                <h3 class="text-lg font-bold text-zinc-100">Data &amp; AI Engineer</h3>
-                <div class="text-sm font-medium text-amber-400">StratLytics Consulting Private Limited</div>
-              </div>
-              <span class="rounded-full border border-zinc-700 bg-zinc-900 px-3 py-1 font-mono-code text-xs text-zinc-300">Sep 2024 – Present</span>
-            </div>
-
-            <p class="mt-3 text-sm text-zinc-400">
-              Leading a team of 3 developers building multi-agent workflows, RAG systems, forecasting models, and high-throughput data APIs.
-            </p>
-
-            <ul class="mt-4 space-y-2.5 text-sm text-zinc-300">
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i>
-                <span>Shipped multi-agent workflows driving <strong class="text-zinc-100">+20% lead generation</strong> and RAG/vector search serving <strong class="text-zinc-100">~1,000 users</strong>.</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i>
-                <span>Built demand forecasting models achieving <strong class="text-zinc-100">+11% accuracy</strong> (estimated <strong class="text-zinc-100">$12M</strong> reduction in excess inventory).</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i>
-                <span>Engineered Model Risk Management SaaS backend (<strong class="text-zinc-100">-30% manual validation time</strong>) and Flask/SQLAlchemy APIs over dbt/Snowflake (<strong class="text-zinc-100">2M+ records/day</strong>, <strong class="text-zinc-100">-25% manual reporting</strong>).</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-amber-400"></i>
-                <span>Containerized services (<strong class="text-zinc-100">-40% deployment time</strong>) and instrumented compute/API usage (estimated <strong class="text-zinc-100">20–30% lower</strong> LLM API and cloud spend).</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- About / Philosophy -->
-        <div class="min-w-0 lg:col-span-5">
-          <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">Approach</div>
-          <h2 class="mt-1 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">How I Build</h2>
-
-          <div class="mt-6 space-y-4 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6">
-            <blockquote class="border-l-2 border-amber-400 pl-4 text-sm italic text-zinc-200">
-              “Better memory beats a bigger context window.”
-            </blockquote>
-            <p class="text-sm text-zinc-400 leading-relaxed">
-              From solving Stanford CS229 problem sets and building neural networks from scratch to shipping production data pipelines, Hinglish voice agents, and signed-decay state-space models—I like rebuilding systems from first principles until they click.
-            </p>
-            <div class="pt-2">
-              <div class="text-xs font-mono-code uppercase text-zinc-400 mb-2">Core Stack</div>
-              <div class="flex flex-wrap gap-1.5">
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">Python</span>
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">SQLite / Postgres</span>
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">Snowflake / dbt</span>
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">PyTorch</span>
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">LangGraph / MCP</span>
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">Qdrant</span>
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">FastAPI</span>
-                <span class="rounded bg-zinc-800 px-2.5 py-1 font-mono-code text-xs text-zinc-200">Next.js / TypeScript</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WRITING & NOW SECTION -->
-    <section id="writing" class="scroll-mt-20 border-t border-zinc-800/80 py-14">
-      <div class="grid gap-8 lg:grid-cols-12">
-        <div class="min-w-0 lg:col-span-7">
-          <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">04 / Blog &amp; Notes</div>
-          <h2 class="mt-1 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">Learning Graph Notes</h2>
-          <p class="mt-1 text-sm text-zinc-400">Technical notes extracted and synthesized from engineering deep-dives (October 2026). <a href="https://learning-graph-saswat.vercel.app/u/saswat" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:text-amber-300 underline underline-offset-4">All posts ↗</a></p>
-
-          <div class="mt-6 grid gap-3 sm:grid-cols-2">
-            <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-4">
-              <span class="font-mono-code text-[11px] text-amber-400">OCT 2026 · AUDIO &amp; LLMS</span>
-              <h3 class="mt-1 text-sm font-semibold text-zinc-100"><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/ed3bcffc-e13f-473c-b744-6095e1f29a97" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">LLM-Based Audio Models</a></h3>
-              <p class="mt-1 text-xs text-zinc-400">Tokenizing speech, real-time voice pipelines, and end-to-end multimodal audio architectures.</p>
-            </div>
-            <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-4">
-              <span class="font-mono-code text-[11px] text-amber-400">OCT 2026 · NLP</span>
-              <h3 class="mt-1 text-sm font-semibold text-zinc-100"><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/3f73a8ec-9a15-44f3-9d1c-d0129223570c" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">Diachronic Embeddings</a></h3>
-              <p class="mt-1 text-xs text-zinc-400">Measuring semantic change across time slices with aligned vector spaces.</p>
-            </div>
-            <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-4">
-              <span class="font-mono-code text-[11px] text-amber-400">OCT 2026 · INFORMATION THEORY</span>
-              <h3 class="mt-1 text-sm font-semibold text-zinc-100"><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/beead5d7-bf48-4203-bdce-a338650b64e5" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">Entropy, KL Divergence &amp; Perplexity</a></h3>
-              <p class="mt-1 text-xs text-zinc-400">Connecting cross-entropy loss, KL divergence, and language model perplexity.</p>
-            </div>
-            <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-4">
-              <span class="font-mono-code text-[11px] text-amber-400">OCT 2026 · SYSTEMS</span>
-              <h3 class="mt-1 text-sm font-semibold text-zinc-100"><a href="https://learning-graph-saswat.vercel.app/u/saswat/s/af87e028-36bb-467e-9bc8-a90616da9809" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">Python Concurrency</a> &amp; <a href="https://learning-graph-saswat.vercel.app/u/saswat/s/5203527a-175d-4576-9808-880410529c7b" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">RSVP PDF Reader</a></h3>
-              <p class="mt-1 text-xs text-zinc-400">Comparing <code class="font-mono-code">threading</code>, <code class="font-mono-code">multiprocessing</code>, and <code class="font-mono-code">asyncio</code>, plus mobile RSVP reading &amp; <a href="https://learning-graph-saswat.vercel.app/u/saswat/s/d2d0532b-67f3-4565-9258-db54273dba0b" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors"><span class="underline">supply chain cycle stock</span></a>.</p>
-            </div>
-          </div>
-        </div>
-
-        <div id="now" class="min-w-0 lg:col-span-5 scroll-mt-20">
-          <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">05 / Now</div>
-          <h2 class="mt-1 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">Current Focus</h2>
-          <p class="mt-1 text-xs font-mono-code text-zinc-500">Updated Dec 2026</p>
-
-          <ul class="mt-6 space-y-3 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-6 text-sm text-zinc-300">
-            <li class="flex items-start gap-2.5">
-              <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span>
-              <span>Shipping <strong class="text-zinc-100">NoMem v0.4.0</strong> (<code class="font-mono-code text-xs text-amber-300">nomem-ai</code>) with faster SQLite indexing and 100k-message scaling.</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span>
-              <span>Researching <strong class="text-zinc-100">signed-decay SSMs</strong> (negative-eigenvalue Mamba-2 on chunked SSD).</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-sky-400"></span>
-              <span>Running <a href="https://learning-graph-saswat.vercel.app" target="_blank" rel="noopener noreferrer" class="font-bold text-zinc-100 underline underline-offset-4 hover:text-amber-400">Learning Graph</a> MCP &amp; iterating on <strong class="text-zinc-100">Hinglish voice agents</strong>.</span>
-            </li>
-            <li class="flex items-start gap-2.5">
-              <span class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-purple-400"></span>
-              <span>Open to <strong class="text-zinc-100">AI / ML Engineering</strong> roles—happy to chat about LLMs, agent memory, and data systems.</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT SECTION -->
-    <section id="contact" class="scroll-mt-20 border-t border-zinc-800/80 py-14">
-      <div class="rounded-2xl border border-zinc-800 bg-gradient-to-br from-zinc-900/80 to-zinc-950 p-6 sm:p-10">
-        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <div>
-            <div class="font-mono-code text-xs font-semibold uppercase tracking-wider text-amber-400">06 / Contact</div>
-            <h2 class="mt-1 text-2xl font-bold tracking-tight text-zinc-50 sm:text-3xl">Let’s talk AI, Memory &amp; Data</h2>
-            <p class="mt-2 max-w-xl text-sm text-zinc-400">
-              Reach out anytime about NoMem, multi-agent systems, data engineering, or AI/ML engineering opportunities.
-            </p>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-3">
-            <button type="button" data-copy="saswattulo@gmail.com" class="copy-btn inline-flex items-center gap-2 rounded-lg bg-amber-400 px-4 py-2.5 text-sm font-semibold text-ink hover:bg-amber-300 transition-colors">
-              <i data-lucide="mail" class="h-4 w-4"></i>
-              saswattulo@gmail.com
-            </button>
-            <a href="https://github.com/saswattulo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-sm font-medium text-zinc-200 hover:border-zinc-500 transition-colors">
-              <i data-lucide="github" class="h-4 w-4"></i>
-              GitHub
-            </a>
-            <a href="https://x.com/TuloSaswat" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-sm font-medium text-zinc-200 hover:border-zinc-500 transition-colors">
-              <i data-lucide="twitter" class="h-4 w-4"></i>
-              @TuloSaswat
-            </a>
-            <a href="https://www.linkedin.com/in/saswattulo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-sm font-medium text-zinc-200 hover:border-zinc-500 transition-colors">
-              <i data-lucide="linkedin" class="h-4 w-4"></i>
-              LinkedIn
-            </a>
-            <a href="https://www.kaggle.com/saswattulo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-lg border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-sm font-medium text-zinc-200 hover:border-zinc-500 transition-colors">
-              Kaggle
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="border-t border-zinc-800/80 py-8 text-center text-xs text-zinc-500 font-mono-code">
-    Saswat Tulo · Built for saswattulo.github.io · “Let the repos talk about me.”
-  </footer>
-
-  <script>
-    const PROJECTS = [
-      {
-        id: 'nomem',
-        title: 'NoMem — Not Only Memory',
-        badge: 'FLAGSHIP · v0.4.0',
-        category: 'agents',
-        featured: true,
-        summary: 'LLM-free deterministic memory layer for AI agents. Local-first SQLite, ~3 ms writes, zero LLM calls to store, token-budgeted context packing with a decision log. 73.3% LoCoMo & 76.0% LongMemEval.',
-        tags: ['Python', 'SQLite', 'MCP', 'Agents', 'RAG'],
-        url: 'https://github.com/saswattulo/NoMem',
-        links: [{ label: 'PyPI', url: 'https://pypi.org/project/nomem-ai/' }]
-      },
-      {
-        id: 'learning-graph',
-        preview: { image: 'https://learning-graph-saswat.vercel.app/hero/og-v1.jpg' },
-        title: 'Learning Graph',
-        badge: 'LIVE',
-        category: 'agents',
-        featured: false,
-        summary: 'Custom MCP server for Claude that extracts concepts from chats, writes blog posts, deduplicates via Qdrant embeddings, and powers grounded RAG ("Ask my brain").',
-        tags: ['MCP', 'RAG', 'Qdrant', 'Postgres', 'LLM'],
-        url: 'https://learning-graph-saswat.vercel.app',
-        links: [{ label: 'Blog', url: 'https://learning-graph-saswat.vercel.app/u/saswat' }]
-      },
-      {
-        id: 'signed-decay-ssms',
-        title: 'Signed-decay SSMs',
-        badge: 'RESEARCH',
-        category: 'ml',
-        featured: false,
-        summary: 'Negative-decay Mamba-2 via gauge transform on the chunked SSD kernel; matches sequential scan to 5e-16 and trains up to 57x faster at L=2048.',
-        tags: ['PyTorch', 'SSM / Mamba', 'Kernels', 'Research'],
-        url: 'https://github.com/saswattulo/state-search-model'
-      },
-      {
-        id: 'plot-envelope',
-        preview: { frame: 'https://silicon-bricks-assignment-app.vercel.app/' },
-        title: 'Plot Envelope · Bangkok',
-        badge: 'LIVE · 48H BUILD',
-        category: 'fullstack',
-        featured: false,
-        summary: '48-hour build turning Bangkok zoning and building rules into a deterministic rules engine with a 3D massing envelope and pass/fail checklist.',
-        tags: ['Geospatial', '3D', 'Rules Engine'],
-        url: 'https://silicon-bricks-assignment-app.vercel.app/',
-        links: [{ label: 'Code', url: 'https://github.com/saswattulo/silicon-bricks-assignment' }]
-      },
-      {
-        id: 'gratipad',
-        preview: { image: 'https://gratipad.com/og.png' },
-        title: 'GratiPad',
-        badge: 'LIVE SAAS · WEB + ANDROID',
-        category: 'fullstack',
-        featured: false,
-        summary: 'Gratitude journal under BitBlox with paid plans, encrypted entries, offline sync, FastAPI backend, Next.js web, Flutter Android, and a Lamatic.ai Gratitude Coach.',
-        tags: ['LLM', 'FastAPI', 'Next.js', 'Flutter'],
-        url: 'https://gratipad.com'
-      },
-      {
-        id: 'agentstack',
-        title: 'AgentStack',
-        badge: 'OPEN SOURCE',
-        category: 'agents',
-        featured: false,
-        summary: 'Multi-user RAG & voice agent stack: Next.js, FastAPI, Celery, Qdrant, Postgres, LangGraph hybrid retrieval, Groq fallback, and Phoenix/Prometheus/Grafana observability.',
-        tags: ['Python', 'LangGraph', 'FastAPI', 'Qdrant'],
-        url: 'https://github.com/saswattulo/agentstack'
-      },
-      {
-        id: 'bookworm',
-        title: 'bookworm',
-        badge: 'PYPI · bookworm_genai',
-        category: 'tools',
-        featured: false,
-        summary: 'Natural-language bookmark search across Chrome, Firefox, and Brave using a DuckDB vector store and LLM.',
-        tags: ['Python', 'DuckDB', 'LLM', 'CLI'],
-        url: 'https://github.com/saswattulo/bookworm'
-      },
-      {
-        id: 'hinglish-voice',
-        title: 'Hinglish Voice Agent',
-        badge: 'VOICE',
-        category: 'agents',
-        featured: false,
-        summary: 'Conversational voice agent designed to understand and speak natural Hinglish.',
-        tags: ['Python', 'Voice', 'Agents'],
-        url: 'https://github.com/saswattulo/hinglish-voice-agent'
-      },
-      {
-        id: 'rps',
-        title: 'RPS (Q-Learning AI)',
-        badge: 'RL GAME',
-        category: 'ml',
-        featured: false,
-        summary: 'Rock Paper Scissors web app pitted against an adaptive Q-learning reinforcement learning agent.',
-        tags: ['TypeScript', 'Next.js', 'MongoDB', 'RL'],
-        url: 'https://github.com/saswattulo/RPS'
-      },
-      {
-        id: 'resume-revoke',
-        title: 'Resume Revoke',
-        badge: 'PROTOTYPE',
-        category: 'tools',
-        featured: false,
-        summary: 'Streamlit prototype tailoring resumes to job descriptions and rendering clean .tex and PDF outputs.',
-        tags: ['Python', 'Streamlit', 'LaTeX', 'LLM'],
-        url: 'https://github.com/saswattulo/resume-revoke'
-      },
-      {
-        id: 'securepix',
-        title: 'SecurePIX',
-        badge: 'MIT',
-        category: 'tools',
-        featured: false,
-        summary: 'Image encryption and decryption via pixel scrambling and color-shifting with metadata-embedded keys.',
-        tags: ['Python', 'Streamlit', 'Security'],
-        url: 'https://github.com/saswattulo/SecurePIX'
-      },
-      {
-        id: 'nyaymitra',
-        title: 'NyayMitra V2.0',
-        badge: 'NLP CHATBOT',
-        category: 'agents',
-        featured: false,
-        summary: 'Legal assistance chatbot built with Python, Streamlit, and vector search for accessible legal information.',
-        tags: ['Python', 'Streamlit', 'NLP'],
-        url: 'https://github.com/saswattulo/NyayMitra_V2.0'
-      },
-      {
-        id: 'cs229',
-        title: 'CS229 Solutions',
-        badge: 'COURSEWORK',
-        category: 'ml',
-        featured: false,
-        summary: 'Detailed solutions to Stanford CS229 Machine Learning problem sets implemented from scratch.',
-        tags: ['Jupyter', 'ML', 'Math'],
-        url: 'https://github.com/saswattulo/CS229-Solutions'
-      },
-      {
-        id: 'gbm-btc',
-        title: 'GBM for BTC-USD',
-        badge: 'QUANT',
-        category: 'ml',
-        featured: false,
-        summary: 'Geometric Brownian Motion price simulation for BTC-USD using yfinance historical market data.',
-        tags: ['Jupyter', 'Finance', 'Simulation'],
-        url: 'https://github.com/saswattulo/Geometric-Brownian-Motion-simulation-for-BTC-USD'
-      }
-    ];
-
-    let activeFilter = 'all';
-    let searchQuery = '';
-    let accuracyChartInstance = null;
-    let scalingChartInstance = null;
-
-    function showToast(msg) {
-      const toast = document.getElementById('toast');
-      const toastMsg = document.getElementById('toast-msg');
-      toastMsg.textContent = msg;
-      toast.classList.remove('hidden');
-      toast.classList.add('flex');
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(() => {
-        toast.classList.add('hidden');
-        toast.classList.remove('flex');
-      }, 2200);
-    }
-
-    function copyText(text) {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => showToast('Copied: ' + text)).catch(() => fallbackCopy(text));
-      } else {
-        fallbackCopy(text);
-      }
-    }
-
-    function fallbackCopy(text) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      try {
-        document.execCommand('copy');
-        showToast('Copied: ' + text);
-      } catch (e) {
-        showToast('Copy failed');
-      }
-      document.body.removeChild(ta);
-    }
-
-    function renderPreview(p) {
-      if (!p.preview) return '';
-      const media = p.preview.image
-        ? `<img src="${p.preview.image}" alt="${p.title} website preview" loading="lazy" onerror="this.parentElement.remove()" class="h-full w-full object-cover" />`
-        : `<iframe src="${p.preview.frame}" title="${p.title} website preview" loading="lazy" tabindex="-1" sandbox="allow-scripts allow-same-origin" class="pointer-events-none absolute left-0 top-0 origin-top-left border-0" style="width:400%;height:400%;transform:scale(.25)"></iframe>`;
-      return `<a href="${p.url}" target="_blank" rel="noopener noreferrer" aria-label="Visit ${p.title}" class="relative mt-4 block aspect-[1200/630] overflow-hidden rounded-lg border border-zinc-800 bg-zinc-950">${media}</a>`;
-    }
-
-    function renderProjects() {
-      const grid = document.getElementById('projects-grid');
-      const empty = document.getElementById('projects-empty');
-      const q = searchQuery.trim().toLowerCase();
-
-      const filtered = PROJECTS.filter((p) => {
-        const matchesCat = activeFilter === 'all' || p.category === activeFilter;
-        const matchesSearch =
-          !q ||
-          p.title.toLowerCase().includes(q) ||
-          p.summary.toLowerCase().includes(q) ||
-          p.tags.some((t) => t.toLowerCase().includes(q));
-        return matchesCat && matchesSearch;
-      });
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '';
-        empty.classList.remove('hidden');
-        return;
-      }
-
-      empty.classList.add('hidden');
-      grid.innerHTML = filtered
-        .map((p) => {
-          const borderClass = p.featured
-            ? 'border-amber-400/60 bg-gradient-to-b from-amber-400/10 to-zinc-900/70'
-            : 'border-zinc-800 bg-zinc-900/40 hover:border-zinc-700';
-          const badgeClass = p.featured
-            ? 'bg-amber-400 text-ink font-bold'
-            : 'bg-zinc-800 text-zinc-300';
-          return `
-            <article class="flex flex-col justify-between rounded-2xl border ${borderClass} p-5 transition-colors">
-              <div>
-                <div class="flex items-center justify-between gap-2">
-                  <span class="rounded px-2 py-0.5 font-mono-code text-[10px] uppercase tracking-wide ${badgeClass}">${p.badge}</span>
-                  <a href="${p.url}" target="_blank" rel="noopener noreferrer" aria-label="Open ${p.title}" class="text-zinc-400 hover:text-amber-400 transition-colors">
-                    <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
-                  </a>
-                </div>
-                <h3 class="mt-3 text-base font-bold text-zinc-100">${p.title}</h3>
-                <p class="mt-2 text-xs leading-relaxed text-zinc-400">${p.summary}</p>
-              </div>
-              <div class="mt-4 flex flex-wrap gap-1.5 pt-3 border-t border-zinc-800/70">
-                ${p.tags.map((t) => `<span class="rounded bg-zinc-950/80 border border-zinc-800 px-2 py-0.5 font-mono-code text-[10px] text-zinc-300">${t}</span>`).join('')}
-                ${(p.links || []).map((l) => `<a href="${l.url}" target="_blank" rel="noopener noreferrer" class="ml-auto font-mono-code text-[10px] text-amber-400 underline underline-offset-2 hover:text-amber-300">${l.label} ↗</a>`).join('')}
-              </div>
-              ${renderPreview(p)}
-            </article>
-          `;
-        })
-        .join('');
-
-      if (window.lucide) {
-        window.lucide.createIcons();
-      }
-    }
-
-    function initCharts() {
-      const ctxAcc = document.getElementById('nomemAccuracyChart');
-      if (ctxAcc && window.Chart) {
-        if (accuracyChartInstance) accuracyChartInstance.destroy();
-        accuracyChartInstance = new Chart(ctxAcc, {
-          type: 'bar',
-          data: {
-            labels: ['NoMem (search)', 'NoMem (build_ctx)', 'Mem0 (infer=True)', 'Mem0 (infer=False)', 'No Memory'],
-            datasets: [
-              {
-                label: 'LoCoMo (1,540 q)',
-                data: [73.3, 72.0, 69.4, 60.9, 3.3],
-                backgroundColor: '#facc15',
-                borderRadius: 6,
-              },
-              {
-                label: 'LongMemEval (500 q)',
-                data: [76.0, 74.2, null, 70.4, 9.2],
-                backgroundColor: '#34d399',
-                borderRadius: 6,
-              },
-            ],
-          },
-          options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-              legend: {
-                labels: { font: { family: 'Inter', size: 11 } },
-              },
-              tooltip: {
-                callbacks: {
-                  label: (ctx) => (ctx.raw === null ? `${ctx.dataset.label}: not run (~$210)` : `${ctx.dataset.label}: ${ctx.raw}%`),
-                },
-              },
-            },
-            scales: {
-              x: {
-                ticks: { font: { size: 10 } },
-                grid: { display: false },
-              },
-              y: {
-                min: 0,
-                max: 90,
-                ticks: { callback: (v) => v + '%' },
-                grid: { color: 'rgba(161, 161, 170, 0.12)' },
-              },
-            },
-          },
-        });
-      }
-
-      const ctxScale = document.getElementById('nomemScalingChart');
-      if (ctxScale && window.Chart) {
-        if (scalingChartInstance) scalingChartInstance.destroy();
-        scalingChartInstance = new Chart(ctxScale, {
-          type: 'bar',
-          data: {
-            labels: ['search p50 (ms)', 'search p95 (ms)', 'build_ctx p50 (ms)', 'build_ctx p95 (ms)'],
-            datasets: [
-              {
-                label: 'Before (main 2026-12-01)',
-                data: [93, 202, 215, 342],
-                backgroundColor: '#52525b',
-                borderRadius: 6,
-              },
-              {
-                label: 'NoMem v0.4.0',
-                data: [34, 59, 55, 78],
-                backgroundColor: '#facc15',
-                borderRadius: 6,
-              },
-            ],
-          },
-          options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-              legend: {
-                labels: { font: { family: 'Inter', size: 11 } },
-              },
-            },
-            scales: {
-              x: {
-                ticks: { font: { size: 10 } },
-                grid: { display: false },
-              },
-              y: {
-                min: 0,
-                ticks: { callback: (v) => v + ' ms' },
-                grid: { color: 'rgba(161, 161, 170, 0.12)' },
-              },
-            },
-          },
-        });
-      }
-    }
-
-    function applyTheme(mode) {
-      const light = mode === 'light';
-      document.documentElement.classList.toggle('light', light);
-      document.getElementById('theme-icon-sun')?.classList.toggle('hidden', !light);
-      document.getElementById('theme-icon-moon')?.classList.toggle('hidden', light);
-      if (window.Chart) {
-        Chart.defaults.color = light ? '#52525b' : '#a1a1aa';
-        initCharts();
-      }
-      try { localStorage.setItem('saswat_theme', mode); } catch (e) {}
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      if (window.lucide) {
-        window.lucide.createIcons();
-      }
-      renderProjects();
-      // Theme init
-      let savedTheme = 'dark';
-      try {
-        savedTheme = localStorage.getItem('saswat_theme') || 'dark';
-      } catch (e) {}
-      applyTheme(savedTheme);
-
-      document.getElementById('theme-toggle').addEventListener('click', () => {
-        const isLight = document.documentElement.classList.contains('light');
-        applyTheme(isLight ? 'dark' : 'light');
-      });
-
-      // Mobile menu
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      mobileBtn.addEventListener('click', () => {
-        const open = !mobileMenu.classList.contains('hidden');
-        mobileMenu.classList.toggle('hidden');
-        mobileBtn.setAttribute('aria-expanded', String(!open));
-      });
-      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
-        link.addEventListener('click', () => {
-          mobileMenu.classList.add('hidden');
-          mobileBtn.setAttribute('aria-expanded', 'false');
-        });
-      });
-
-      // Benchmark tabs
-      const tabAcc = document.getElementById('tab-accuracy');
-      const tabScale = document.getElementById('tab-scaling');
-      const viewAcc = document.getElementById('view-accuracy');
-      const viewScale = document.getElementById('view-scaling');
-
-      tabAcc.addEventListener('click', () => {
-        tabAcc.setAttribute('aria-selected', 'true');
-        tabScale.setAttribute('aria-selected', 'false');
-        tabAcc.classList.add('bg-amber-400', 'text-ink');
-        tabAcc.classList.remove('text-zinc-400');
-        tabScale.classList.remove('bg-amber-400', 'text-ink');
-        tabScale.classList.add('text-zinc-400');
-        viewAcc.classList.remove('hidden');
-        viewScale.classList.add('hidden');
-      });
-
-      tabScale.addEventListener('click', () => {
-        tabScale.setAttribute('aria-selected', 'true');
-        tabAcc.setAttribute('aria-selected', 'false');
-        tabScale.classList.add('bg-amber-400', 'text-ink');
-        tabScale.classList.remove('text-zinc-400');
-        tabAcc.classList.remove('bg-amber-400', 'text-ink');
-        tabAcc.classList.add('text-zinc-400');
-        viewScale.classList.remove('hidden');
-        viewAcc.classList.add('hidden');
-      });
-
-      // Project filters & search
-      document.querySelectorAll('.filter-pill').forEach((pill) => {
-        pill.addEventListener('click', () => {
-          activeFilter = pill.getAttribute('data-filter');
-          document.querySelectorAll('.filter-pill').forEach((p) => {
-            p.classList.remove('bg-amber-400', 'text-ink', 'font-semibold');
-            p.classList.add('border', 'border-zinc-800', 'bg-zinc-900', 'text-zinc-300', 'font-medium');
-          });
-          pill.classList.add('bg-amber-400', 'text-ink', 'font-semibold');
-          pill.classList.remove('border', 'border-zinc-800', 'bg-zinc-900', 'text-zinc-300', 'font-medium');
-          renderProjects();
-        });
-      });
-
-      document.getElementById('project-search').addEventListener('input', (e) => {
-        searchQuery = e.target.value;
-        renderProjects();
-      });
-
-      // Copy buttons
-      document.querySelectorAll('.copy-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          copyText(btn.getAttribute('data-copy'));
-        });
-      });
-    });
-  </script>
+/* copy */
+document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{
+  try{await navigator.clipboard.writeText(b.dataset.copy)}catch(e){}
+  const t=$("toast");t.textContent="Copied "+b.dataset.copy;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),2000)});
+</script>
 </body>
 </html>
