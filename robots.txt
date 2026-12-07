@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saswattulo.github.io/sitemap.xml

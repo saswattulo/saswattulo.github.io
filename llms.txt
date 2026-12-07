@@ -1,0 +1,18 @@
+# Saswat Tulo
+
+> AI & Data Engineer and creator of NoMem, an open-source, LLM-free memory layer for AI agents. Open to AI/ML engineering roles.
+
+## Key facts
+- NoMem (v0.4.0, Apache-2.0): stores messages verbatim in local SQLite, deterministic indexing, token-budgeted context with a decision log. Install: pip install nomem-ai
+- NoMem scores 73.3% on LoCoMo (Mem0 with LLM on write: 69.4%) and 76.0% on LongMemEval, with zero LLM calls to store.
+- At 100,000 messages: search median 34 ms, p95 59 ms, peak reader memory 252 MB.
+- Current role: Data & AI Engineer at StratLytics Consulting Private Limited since Sep 2024, leading a team of 3.
+
+## Links
+- [Portfolio](https://saswattulo.github.io/)
+- [NoMem on GitHub](https://github.com/saswattulo/NoMem)
+- [NoMem on PyPI](https://pypi.org/project/nomem-ai/)
+- [GitHub](https://github.com/saswattulo)
+- [Learning Graph notes](https://learning-graph-saswat.vercel.app/u/saswat)
+- [LinkedIn](https://www.linkedin.com/in/saswattulo)
+- Contact: saswattulo@gmail.com
